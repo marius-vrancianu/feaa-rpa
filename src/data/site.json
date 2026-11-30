@@ -1,0 +1,25 @@
+{
+  "siteUrl": "https://marius-vrancianu.github.io/feaa-rpa/",
+  "siteLabel": "marius-vrancianu.github.io/feaa-rpa",
+  "lecturer": {
+    "name": "Marius Vrâncianu",
+    "role": "Lead RPA Developer & Solution Architect @ Automatify AG",
+    "email": "marius.vrancianu@automatify.ch",
+    "linkedin": "https://www.linkedin.com/in/marius-vrancianu"
+  },
+  "company": {
+    "name": "Automatify AG",
+    "profile": "Automation consulting & engineering company founded in 2021 across Switzerland and Romania, focused on the DACH market. UiPath & Automation Anywhere Platinum Partner; certified on MS Azure AI Foundry, MS Power Platform, Boomi, and Meta Llama.",
+    "links": [
+      { "t": "Website", "url": "https://automatify.ch/en" },
+      { "t": "Case studies & project demos", "url": "https://automatify.ch/en/cases" },
+      { "t": "LinkedIn", "url": "https://www.linkedin.com/company/automatify-ag" }
+    ],
+    "address": "Zwirnereistrasse 22, CH-8304 Wallisellen",
+    "email": "hello@automatify.ch"
+  },
+  "academic": {
+    "text": "Guest lecture for the Master’s programmes of the Faculty of Economics and Business Administration, Alexandru Ioan Cuza University of Iași.",
+    "footer": "FEAA · Alexandru Ioan Cuza University of Iași — Guest Lecture"
+  }
+}

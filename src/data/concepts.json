@@ -1,0 +1,30 @@
+{
+  "is": {
+    "paradigmLabel": "The paradigm",
+    "paradigm": "Old technology, new paradigm.",
+    "paradigmText": "Accessing systems and databases through the **front-end GUI, like a human** — rather than through classic back-end APIs or databases.",
+    "pros": ["Low-code", "Fast to ship", "Cheap relative to legacy rewrites", "Runs on top of existing infrastructure"],
+    "cons": ["Brittle when target UIs change unexpectedly", "Costly to maintain in complex, shifting IT landscapes"]
+  },
+  "isnt": {
+    "items": [
+      { "t": "Artificial Intelligence", "d": "…although AI is increasingly bolted on top." },
+      { "t": "Physical robotics", "d": "…despite the name and the stock-photo cyborgs." },
+      { "t": "Database or API integration", "d": "…yet — that is standard backend engineering." },
+      { "t": "Purely a management initiative", "d": "…albeit it lives or dies by business sponsorship." }
+    ],
+    "quoteLead": "Think of RPA as the hot glue, the cement, and",
+    "quoteAccent": "the duct tape of the digital workplace."
+  },
+  "robot": {
+    "eyebrow": "02 · The software robot",
+    "headline": "A Simple Reflex",
+    "headlineAccent": "Software Agent.",
+    "text": "By textbook computer-science definition, a classic software robot is **explicitly programmed and deterministic**. It mimics human mouse and keyboard input across desktop, web, or mobile GUIs — in the foreground or the background.",
+    "tags": ["Explicitly programmed", "Deterministic", "Mouse + keyboard", "Foreground / background"],
+    "bubble": "Hey man… would you tick this “I’m not a robot” box for me?",
+    "captchaLabel": "I’m not a robot",
+    "captchaHint": "Go on. Click it.",
+    "toast": "Nice try. Classic RPA usually gets stuck here. Keep scrolling to 2025 to see what happens next."
+  }
+}

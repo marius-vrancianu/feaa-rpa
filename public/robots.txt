@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://marius-vrancianu.github.io/feaa-rpa/sitemap.xml

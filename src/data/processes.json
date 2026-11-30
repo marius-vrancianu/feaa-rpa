@@ -1,0 +1,280 @@
+{
+  "_comment": "suitability: classic | hybrid | agentic. A process can belong to several departments (e.g. payroll). Department counts are computed automatically.",
+  "departments": [
+    "Finance",
+    "HR",
+    "Procurement",
+    "IT",
+    "Legal",
+    "Business Support Ops"
+  ],
+  "processes": [
+    {
+      "name": "Perform planning and management accounting",
+      "departments": [
+        "Finance"
+      ],
+      "suitability": "hybrid"
+    },
+    {
+      "name": "Perform revenue accounting",
+      "departments": [
+        "Finance"
+      ],
+      "suitability": "classic"
+    },
+    {
+      "name": "Perform general accounting and reporting",
+      "departments": [
+        "Finance"
+      ],
+      "suitability": "classic"
+    },
+    {
+      "name": "Manage FA project / Special Projects / M&A",
+      "departments": [
+        "Finance"
+      ],
+      "suitability": "agentic"
+    },
+    {
+      "name": "Process payroll",
+      "departments": [
+        "Finance",
+        "HR"
+      ],
+      "suitability": "classic"
+    },
+    {
+      "name": "Process accounts payable and expense reimbursements",
+      "departments": [
+        "Finance"
+      ],
+      "suitability": "hybrid"
+    },
+    {
+      "name": "Manage treasury operations",
+      "departments": [
+        "Finance"
+      ],
+      "suitability": "classic"
+    },
+    {
+      "name": "Manage internal controls",
+      "departments": [
+        "Finance"
+      ],
+      "suitability": "hybrid"
+    },
+    {
+      "name": "Manage taxes",
+      "departments": [
+        "Finance"
+      ],
+      "suitability": "hybrid"
+    },
+    {
+      "name": "Develop and manage HR planning, policies and strategies",
+      "departments": [
+        "HR"
+      ],
+      "suitability": "agentic"
+    },
+    {
+      "name": "Recruit, source and select employees",
+      "departments": [
+        "HR"
+      ],
+      "suitability": "hybrid"
+    },
+    {
+      "name": "Develop and counsel employees",
+      "departments": [
+        "HR"
+      ],
+      "suitability": "agentic"
+    },
+    {
+      "name": "Reward and retain employees",
+      "departments": [
+        "HR"
+      ],
+      "suitability": "hybrid"
+    },
+    {
+      "name": "Redeploy and retire employees",
+      "departments": [
+        "HR"
+      ],
+      "suitability": "hybrid"
+    },
+    {
+      "name": "Manage employee information",
+      "departments": [
+        "HR"
+      ],
+      "suitability": "classic"
+    },
+    {
+      "name": "Manage procurement strategy, governance & performance",
+      "departments": [
+        "Procurement"
+      ],
+      "suitability": "agentic"
+    },
+    {
+      "name": "Analyze spend & forecast demand",
+      "departments": [
+        "Procurement"
+      ],
+      "suitability": "hybrid"
+    },
+    {
+      "name": "Manage category & sourcing",
+      "departments": [
+        "Procurement"
+      ],
+      "suitability": "agentic"
+    },
+    {
+      "name": "Manage supplier relationship",
+      "departments": [
+        "Procurement"
+      ],
+      "suitability": "agentic"
+    },
+    {
+      "name": "Manage contracts lifecycle",
+      "departments": [
+        "Procurement"
+      ],
+      "suitability": "hybrid"
+    },
+    {
+      "name": "Manage purchases",
+      "departments": [
+        "Procurement"
+      ],
+      "suitability": "classic"
+    },
+    {
+      "name": "Manage procurement master data",
+      "departments": [
+        "Procurement"
+      ],
+      "suitability": "classic"
+    },
+    {
+      "name": "Procure materials and services",
+      "departments": [
+        "Procurement"
+      ],
+      "suitability": "classic"
+    },
+    {
+      "name": "Manage the business of information technology",
+      "departments": [
+        "IT"
+      ],
+      "suitability": "agentic"
+    },
+    {
+      "name": "Develop and manage IT customer relationships",
+      "departments": [
+        "IT"
+      ],
+      "suitability": "agentic"
+    },
+    {
+      "name": "Manage business resiliency and risk",
+      "departments": [
+        "IT"
+      ],
+      "suitability": "hybrid"
+    },
+    {
+      "name": "Manage enterprise information",
+      "departments": [
+        "IT"
+      ],
+      "suitability": "classic"
+    },
+    {
+      "name": "Develop and maintain information technology solutions",
+      "departments": [
+        "IT"
+      ],
+      "suitability": "agentic"
+    },
+    {
+      "name": "Deploy information technology solutions",
+      "departments": [
+        "IT"
+      ],
+      "suitability": "classic"
+    },
+    {
+      "name": "Deliver and support information technology services",
+      "departments": [
+        "IT"
+      ],
+      "suitability": "hybrid"
+    },
+    {
+      "name": "Manage IT knowledge",
+      "departments": [
+        "IT"
+      ],
+      "suitability": "agentic"
+    },
+    {
+      "name": "Safeguarding",
+      "departments": [
+        "Legal"
+      ],
+      "suitability": "hybrid"
+    },
+    {
+      "name": "Litigation",
+      "departments": [
+        "Legal"
+      ],
+      "suitability": "agentic"
+    },
+    {
+      "name": "Legal management and support",
+      "departments": [
+        "Legal"
+      ],
+      "suitability": "hybrid"
+    },
+    {
+      "name": "General office management",
+      "departments": [
+        "Business Support Ops"
+      ],
+      "suitability": "hybrid"
+    },
+    {
+      "name": "Correspondence management",
+      "departments": [
+        "Business Support Ops"
+      ],
+      "suitability": "hybrid"
+    },
+    {
+      "name": "Building and facilities management",
+      "departments": [
+        "Business Support Ops"
+      ],
+      "suitability": "classic"
+    },
+    {
+      "name": "Vehicle management",
+      "departments": [
+        "Business Support Ops"
+      ],
+      "suitability": "classic"
+    }
+  ]
+}

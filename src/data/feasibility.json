@@ -1,0 +1,28 @@
+{
+  "_comment": "Flags: [kind, text]. kind = agent | ai | caution | driver. 'yes'/'no' is the flag shown for that answer. Verdict rules live in src/lib/feasibility.ts and reference criteria by position (1-10).",
+  "criteria": [
+    { "q": "Rule-driven decisions?", "hint": "No cognitive judgment required", "no": ["agent", "Needs a reasoning agent (APA)"] },
+    { "q": "Repetitive & high-volume?", "hint": "Daily/weekly frequency; strong FTE savings", "no": ["agent", "Low ROI for a full RPA build — consider an ad-hoc prompted agent (e.g. UiPath Delegate) or skip"] },
+    { "q": "Structured electronic inputs?", "hint": "Excel, CSV, XML, APIs, clean digital PDFs — not scans or messy prose", "no": ["ai", "Needs AI Document Understanding / Vision-LLM extraction layer"] },
+    { "q": "Prone to human error?", "hint": "Copy-paste typos, compliance slips", "yes": ["driver", "Removes human error"] },
+    { "q": "Complex or frequently changing IT/UI landscape?", "hint": "Volatile screens, many systems", "caution": true, "yes": ["caution", "Higher maintenance risk — prefer APIs, self-healing selectors, ScreenPlay, or computer-use agents"] },
+    { "q": "Clear electronic start & end points?", "hint": "Defined digital trigger and target system", "no": ["agent", "Needs intake redesign or a conversational/email trigger agent"] },
+    { "q": "Data-intensive?", "hint": "Moving/reconciling many fields or records", "yes": ["driver", "Strong deterministic RPA driver"] },
+    { "q": "Can run out of office hours?", "hint": "Overnight/weekend unattended batch execution", "yes": ["driver", "Unattended bot fit"], "no": ["caution", "Prefer an attended bot or HITL copilot"] },
+    { "q": "Contains sensitive / regulated data?", "hint": "PII, finance, health", "caution": true, "yes": ["caution", "Governance & security advisory: AI Trust Center, RBAC, audit logs, or self-hosted/local LLMs"] },
+    { "q": "Low exception & variation rate?", "hint": "Few edge cases, stable mature process", "no": ["agent", "Needs a hybrid agentic exception handler + Human-in-the-Loop escalation"] }
+  ],
+  "verdicts": [
+    { "id": "classic", "name": "Strong Classic RPA Candidate", "sub": "Deterministic", "rec": "Standard deterministic RPA (plus APIs where available) for speed, reliability, and low token cost." },
+    { "id": "hybrid", "name": "Hybrid RPA + AI", "sub": "Best of both worlds", "rec": "Keep deterministic RPA for predictable system updates, insert an LLM/IDP step for parsing or classification, and add HITL escalations." },
+    { "id": "agentic", "name": "Agentic Automation (APA) Recommended", "sub": "Goal-driven agents", "rec": "Deterministic scripts will break or cost too much to maintain. Deploy goal-driven agents with guardrails and LLM-as-a-judge evals." },
+    { "id": "fix", "name": "Fix / Digitize the Process First", "sub": "Don’t automate chaos", "rec": "Standardize and digitize the process before adding bots or agents." }
+  ],
+  "presets": [
+    { "name": "Monthly Invoice Posting", "answers": [1, 1, 1, 1, 0, 1, 1, 1, 1, 1] },
+    { "name": "Scanned Supplier Invoices", "answers": [1, 1, 0, 1, 0, 1, 1, 1, 1, 1] },
+    { "name": "Messy Customer Support Emails", "answers": [0, 1, 0, 1, 0, 1, 0, 1, 1, 0] },
+    { "name": "One-Off Market Research", "answers": [0, 0, 0, 0, 1, 1, 1, 0, 0, 0] },
+    { "name": "Paper-Based Supplier Onboarding", "answers": [1, 0, 0, 1, 0, 0, 1, 0, 1, 0] }
+  ]
+}

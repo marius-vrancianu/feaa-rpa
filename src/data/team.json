@@ -1,0 +1,22 @@
+{
+  "roles": [
+    { "id": "BA", "name": "RPA Business Analyst", "blurb": "Documents the As-Is process, interviews SMEs, maps edge cases, and spots business optimizations before a single line of automation is built.", "agentic": "UiPath Cartographer drafts As-Is maps and PDDs from discovery data" },
+    { "id": "PM", "name": "RPA Project Manager", "blurb": "Primary liaison across stakeholders, client and technical team; owns timelines, milestones, risk tracking and ceremonies.", "agentic": "Now also owns agent KPIs and escalation paths" },
+    { "id": "SA", "name": "RPA Solution Architect", "blurb": "Holds the bird’s-eye view: To-Be architecture, IT ecosystem integration, licensing, security and code-quality governance.", "agentic": "Designs guardrails, MCP connections and model governance" },
+    { "id": "INFRA", "name": "RPA Infrastructure Engineer", "blurb": "Provisions and secures VMs, Dev/Test/Staging/Prod environments, bot credentials, system access and runtime services.", "agentic": "Adds LLM gateways, self-hosted models and agent identities" },
+    { "id": "DEV", "name": "RPA Developer", "blurb": "The delivery backbone: builds workflows and agents, runs unit and functional tests, deploys, and maintains production bots.", "agentic": "Autonomous coding agents accelerate unit builds" }
+  ],
+  "stages": [
+    { "name": "Assessment", "roles": ["PM", "BA"], "support": [], "note": "Feasibility & ROI check." },
+    { "name": "Analysis & Documentation", "roles": ["BA", "SA"], "support": [], "note": "PDD & SDD blueprints.", "agentic": "UiPath Cartographer accelerates BA documentation" },
+    { "name": "Kick-Off", "roles": ["PM", "BA", "SA", "DEV"], "support": ["INFRA"], "note": "Alignment & environment readiness." },
+    { "name": "Unit Development & Testing", "roles": ["DEV"], "support": [], "note": "Building modular workflows and agents.", "agentic": "Autonomous coding agents accelerate unit builds" },
+    { "name": "Project Assembly", "roles": ["SA", "DEV"], "support": [], "note": "End-to-end integration & code review." },
+    { "name": "UAT in Dev Environment", "roles": ["PM", "SA", "DEV"], "support": [], "note": "Business SME validation against test data.", "agentic": "LLM-as-a-Judge & evals enter UAT" },
+    { "name": "Migration to Prod", "roles": ["SA", "DEV"], "support": ["INFRA"], "note": "Environment promotion." },
+    { "name": "UAT in Prod Environment", "roles": ["SA", "DEV"], "support": [], "note": "Controlled dry-run in production." },
+    { "name": "Handover Documentation", "roles": ["PM", "BA", "SA", "DEV"], "support": [], "note": "Runbooks, exception guides, ownership transfer." },
+    { "name": "Go-Live & Hypercare", "roles": ["PM", "SA", "DEV"], "support": [], "note": "Closely monitored production launch." },
+    { "name": "Generic Maintenance", "roles": ["DEV"], "support": [], "note": "Monitoring, selector/API updates, continuous tuning.", "agentic": "Self-healing & agent escalations change maintenance" }
+  ]
+}

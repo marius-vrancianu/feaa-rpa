@@ -1,0 +1,76 @@
+{
+  "_comment": "Text fields support **bold** and [link text](https://url) markup.",
+  "rpaLeaders": [
+    { "name": "UiPath", "text": "Romanian-founded global leader (NYSE: PATH). Mature end-to-end suite — Studio, Orchestrator, Action Center, Document Understanding, Maestro, ScreenPlay, Autopilot — with deep .NET (C#/VB.NET) extensibility." },
+    { "name": "Microsoft Power Automate", "text": "Part of Power Platform, woven into Microsoft 365, Azure, Dataverse and Copilot Studio. Cloud flows for SaaS/APIs, Desktop flows for legacy GUIs." },
+    { "name": "Automation Anywhere", "text": "Cloud-native Automation 360 with Bot Store and a strong agentic-AI push. Community Edition needs zero local install." }
+  ],
+  "gartner": {
+    "title": "Gartner Magic Quadrant for RPA · as of January 2025",
+    "quadrants": [
+      { "name": "Leaders", "vendors": "UiPath, Automation Anywhere, Microsoft, SS&C Blue Prism" },
+      { "name": "Challengers", "vendors": "Pegasystems, Appian, SAP" },
+      { "name": "Visionaries", "vendors": "ServiceNow, Salesforce" },
+      { "name": "Niche Players", "vendors": "Samsung SDS, Laiye, IBM, EvoluteIQ" }
+    ],
+    "note": "Notable open-source / scripting tools: AutoHotkey, Robot Framework."
+  },
+  "apaPlatforms": [
+    { "name": "UiPath Agentic Automation", "text": "Maestro (BPMN + multi-agent orchestration), ScreenPlay, Agent Builder, Cartographer, Delegate." },
+    { "name": "OpenAI — ChatGPT Agent Mode & AgentKit", "text": "Browser-capable autonomous task execution, plus a developer SDK for tool use and evals." },
+    { "name": "Google — Gemini Agent / Chrome / Antigravity", "text": "Workspace and Chrome browser automation with long-context document and code reasoning." },
+    { "name": "Anthropic — Claude Computer Use, Cowork & Dispatch", "text": "Vision-driven GUI execution against arbitrary software, plus desktop delegation and cross-system orchestration." },
+    { "name": "Microsoft Copilot Studio", "text": "Enterprise low-code conversational and autonomous agents across the Microsoft ecosystem." }
+  ],
+  "guides": [
+    {
+      "id": "uipath",
+      "name": "UiPath",
+      "steps": [
+        "Create a free account at [cloud.uipath.com](https://cloud.uipath.com).",
+        "Download and install **UiPath Studio Community Edition** — perpetually free for educational and individual use.",
+        "Choose **StudioX** (business / no-code) or **Studio** (developer / pro).",
+        "Sign in with the same account at [academy.uipath.com](https://academy.uipath.com) and build your first bot in minutes."
+      ],
+      "requirements": "Windows, 4 GB+ RAM, 5 GB disk. Studio Web runs cross-platform in the browser."
+    },
+    {
+      "id": "ms",
+      "name": "MS Power Platform",
+      "steps": [
+        "Sign up with a personal or university Microsoft account at [powerautomate.microsoft.com](https://powerautomate.microsoft.com/en-us/pricing) (Free / Try Free plan).",
+        "Start the structured learning paths at [Microsoft Learn · Power Platform](https://learn.microsoft.com/en-us/training/powerplatform/)."
+      ],
+      "requirements": "A browser for Cloud Flows; Windows for Power Automate Desktop."
+    },
+    {
+      "id": "aa",
+      "name": "Automation Anywhere",
+      "steps": [
+        "Register for [Community Edition](https://www.automationanywhere.com/products/enterprise/community-edition) — a 100% cloud-based IDE.",
+        "Follow courses at [Automation Anywhere University](https://university.automationanywhere.com/) and join the community at [A-People](https://apeople.automationanywhere.com)."
+      ],
+      "requirements": "A modern browser and a stable internet connection."
+    }
+  ],
+  "localLlms": {
+    "intro": "Why run models locally: data privacy, zero API cost, and offline experimentation.",
+    "items": [
+      { "name": "Ollama", "url": "https://ollama.com/", "text": "Developer-favourite CLI/API runtime for running open-weight models locally, effortlessly." },
+      { "name": "LM Studio", "url": "https://lmstudio.ai", "text": "Polished desktop GUI with a local OpenAI-compatible API server — plug it straight into RPA and agent workflows." },
+      { "name": "GPT4All", "url": "https://www.nomic.ai/gpt4all", "text": "Beginner-friendly desktop app with built-in local document chat (LocalDocs RAG)." }
+    ]
+  },
+  "faqs": [
+    { "q": "Do I need programming skills to start?", "a": "Not strictly — especially for BA/PM tracks or low-code StudioX and agent builders. Basic familiarity with logic, OOP, .NET (C#/VB.NET), Python, HTML/JS and prompting gives you a massive edge." },
+    { "q": "Are these tools free for students?", "a": "Yes: UiPath Community Edition, Automation Anywhere Community Edition, Power Automate Free/Developer plans, and all three local LLM runtimes are free for learning." },
+    { "q": "What if I use macOS or Linux?", "a": "Classic enterprise desktop UI automation still leans heavily on Windows, but cloud IDEs (UiPath Studio Web, Automation Anywhere, Power Automate Cloud), browser-based agents and open-source tools like Robot Framework work natively on macOS and Linux." }
+  ],
+  "reading": [
+    { "t": "Automatify — Agentic AI explained", "url": "https://www.automatify.ch/en/trendthema-agentic-ai/" },
+    { "t": "UiPath ScreenPlay docs", "url": "https://docs.uipath.com/agents/automation-cloud/latest/user-guide-screenplay/overview" },
+    { "t": "Anthropic — Computer Use", "url": "https://www.anthropic.com/news/3-5-models-and-computer-use" },
+    { "t": "OpenAI — ChatGPT Agent Mode", "url": "https://chatgpt.com/features/agent/" },
+    { "t": "Google — Gemini Agent overview", "url": "https://gemini.google/overview/agent/" }
+  ]
+}

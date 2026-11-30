@@ -1,0 +1,46 @@
+/* Automatify brand tokens. Base palette: orange #d45f2a, off-white #ededeb,
+   ink #1a1714, grey #59534b, RPA blue #3771ae. The *-ink variants are darker
+   so small text meets WCAG AA (4.5:1) on the off-white background. */
+:root {
+  --bg: #ededeb;
+  --surface: #ffffff;
+  --surface-2: #f5f5f3;
+  --ink: #1a1714;
+  --ink-2: #59534b;
+  --line: #dcdbd7;
+  --line-2: #c6c3bd;
+  --rpa: #3771ae;
+  --rpa-ink: #2d6099;
+  --rpa-soft: #dde6f0;
+  --ai: #d45f2a;
+  --ai-ink: #a84a1e;
+  --ai-soft: #f5e2d8;
+  --on-ink: #ffffff;
+  --logo-filter: none;
+  --shadow: 0 1px 2px oklch(0.2 0.01 70 / .05), 0 12px 32px -18px oklch(0.2 0.01 70 / .18);
+  --font-sans: 'Helvetica Neue', Helvetica, Arial, sans-serif;
+  --font-mono: 'IBM Plex Mono', ui-monospace, monospace;
+  --gutter: clamp(16px, 4vw, 40px);
+  --hdr-h: 64px;
+  color-scheme: light;
+}
+
+[data-theme="dark"] {
+  --bg: #1a1714;
+  --surface: #23201c;
+  --surface-2: #2b2723;
+  --ink: #ededeb;
+  --ink-2: #b3ada4;
+  --line: #38332d;
+  --line-2: #4a443d;
+  --rpa: #6c9fd8;
+  --rpa-ink: #8db5e3;
+  --rpa-soft: #1f2b3a;
+  --ai: #e0703c;
+  --ai-ink: #ec8a5a;
+  --ai-soft: #3a2418;
+  --on-ink: #1a1714;
+  --logo-filter: invert(1);
+  --shadow: 0 1px 2px oklch(0 0 0 / .3), 0 12px 32px -18px oklch(0 0 0 / .6);
+  color-scheme: dark;
+}

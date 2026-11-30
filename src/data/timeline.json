@@ -1,0 +1,157 @@
+{
+  "eras": [
+    {
+      "years": "1980s – 1990s",
+      "short": "'80s–'90s",
+      "title": "Personal Computing & GUI Advent",
+      "context": "PCs and GUIs go mainstream; office suites replace paper ledgers.",
+      "rpa": [
+        { "t": "Keystroke macros in spreadsheets", "d": "Lotus 1-2-3, 1983" },
+        { "t": "Application-embedded scripting", "d": "VBA in Excel 5.0, 1993 · Office 97 unification" },
+        { "t": "Basic OS task schedulers", "d": "Windows Task Scheduler, 1995" }
+      ],
+      "ai": [
+        { "t": "Commercial omni-font OCR", "d": "Beyond rudimentary pixel/shape matching, for clean print" },
+        { "t": "First commercial CNNs", "d": "LeNet, 1989–1993 · ZIP codes and checks" },
+        { "t": "Unconstrained cursive", "d": "Still unsolved" }
+      ],
+      "demos": []
+    },
+    {
+      "years": "2000s – Early 2010s",
+      "short": "'00s–'10s",
+      "title": "ERP, CRM & Web Portals",
+      "context": "Core business operations consolidate into monolithic client-server ERPs/CRMs (SAP, Oracle, Siebel) and browser-based internal apps.",
+      "rpa": [
+        { "t": "Desktop hotkey utilities", "d": "AutoHotkey, 2003" },
+        { "t": "UI-tree & DOM screen-scraping SDKs", "d": "DeskOver / UiPath, 2005" },
+        { "t": "First-gen back-office digital workers", "d": "Blue Prism, 2001 · Automation Anywhere, 2003 — rigid clicks and copy-paste bridges" }
+      ],
+      "ai": [
+        { "t": "Mature statistical OCR for clean print", "d": "Tesseract, 2005" },
+        { "t": "Classical ML for narrow tasks", "d": "e.g. fraud scoring" },
+        { "t": "Rudimentary pixel-based computer vision", "d": "" },
+        { "t": "Deep learning breakthrough for general CV", "d": "AlexNet, 2012" }
+      ],
+      "demos": []
+    },
+    {
+      "years": "Mid-2010s – 2021",
+      "short": "'15–'21",
+      "title": "Cloud SaaS, APIs & Pre-LLM",
+      "context": "Cloud-first SaaS (Salesforce, Workday, ServiceNow) fragments workflows across dozens of web apps; REST APIs standardize; narrow enterprise AI begins.",
+      "rpa": [
+        { "t": "Strictly rule-bound", "d": "Brittle whenever selectors or schemas change" },
+        { "t": "Centralized Orchestrators", "d": "" },
+        { "t": "Attended & unattended bot fleets", "d": "" },
+        { "t": "Hybrid UI + database + API connectors", "d": "" }
+      ],
+      "ai": [
+        { "t": "Transformers invented", "d": "2017" },
+        { "t": "Handwritten text starting to be solved", "d": "ABBYY" },
+        { "t": "Narrow AI embedded into RPA", "d": "Hybrid selector/CV, custom NER & classification, layout-aware intelligent document processing" }
+      ],
+      "demos": [
+        { "id": "d31", "lane": "rpa", "title": "Classic UI automation · Part 1", "scenario": "A robot drives a desktop application through clicks and keystrokes — exactly as designed, every time.", "steps": ["Trigger", "UI selectors", "Click & type"], "videoUrl": "fjdLAqgwMKA", "start": 172 },
+        { "id": "d32", "lane": "rpa", "title": "Classic UI automation · Part 2", "scenario": "Same paradigm, different apps: deterministic copy-paste bridges between systems.", "steps": ["Read source", "Map fields", "Write target"], "videoUrl": "10_MkXNMpVw", "start": 90 },
+        { "id": "d33", "lane": "ai", "title": "Context-aware invoice extraction", "scenario": "Narrow AI reads invoices of varying layouts and hands clean fields to the robot.", "steps": ["PDF invoice", "Layout-aware IDP", "Validated fields"], "videoUrl": "2qUjd24jqiU", "start": 0 }
+      ]
+    },
+    {
+      "years": "2022 – 2023",
+      "short": "'22–'23",
+      "title": "Generative AI Breakout",
+      "context": "General-purpose generative AI enters mainstream business and developer workflows.",
+      "rpa": [
+        { "t": "UiPath GenAI integrations", "d": "" },
+        { "t": "Clipboard AI", "d": "Smart copy-paste of whole documents and form filling" },
+        { "t": "Microsoft Copilot Studio", "d": "" }
+      ],
+      "ai": [
+        { "t": "Transformer general-purpose chatbots", "d": "InstructGPT, GPT-3.5, ChatGPT" },
+        { "t": "Early coding assistants", "d": "GitHub Copilot, Cursor" },
+        { "t": "First tool-use experiments", "d": "" }
+      ],
+      "demos": [
+        { "id": "d41", "lane": "ai", "title": "Toy HR resume parsing", "scenario": "HR receives scanned CVs; every candidate must end up in the ERP.", "steps": ["Scanned CV", "OCR + GPT NER", "ERP UI fill"], "videoUrl": null, "hood": "The scanned CV is OCR’d into raw text. That text goes to the OpenAI GPT API with a strict schema, which returns structured entities — name, contact, skills, last employer. A classic deterministic robot then types those fields into the ERP screen through ordinary UI selectors. AI reads; RPA writes." }
+      ]
+    },
+    {
+      "years": "2024",
+      "short": "'24",
+      "title": "Early Sparks of General-Purpose AI",
+      "context": "Reasoning models, standardized tool protocols, and enterprise RAG move from labs into production previews.",
+      "rpa": [
+        { "t": "UiPath Autopilot for Developers", "d": "Info retrieval and an early coding agent in Studio" },
+        { "t": "PDF-to-Apps", "d": "" },
+        { "t": "Automated coded test generation", "d": "" },
+        { "t": "AI Trust Center & Context Grounding", "d": "RAG indexing" }
+      ],
+      "ai": [
+        { "t": "Reasoning / chain-of-thought models", "d": "OpenAI o1-preview" },
+        { "t": "Model Context Protocol (MCP) introduced", "d": "" },
+        { "t": "Early computer-use & autonomous coding experiments", "d": "" },
+        { "t": "Enforceable structured outputs in LLM APIs", "d": "" },
+        { "t": "RAG reaches state of the art", "d": "" }
+      ],
+      "demos": []
+    },
+    {
+      "years": "2025",
+      "short": "'25 ✦",
+      "title": "“The Year of the Agents”",
+      "context": "THE MERGE: deterministic automation and autonomous AI agents fuse into unified Agentic Process Automation (APA).",
+      "merged": true,
+      "badge": "✦ Convergence",
+      "rpaSub": "Heritage",
+      "aiSub": "Frontier",
+      "rpa": [
+        { "t": "Self-healing automations", "d": "" },
+        { "t": "Agent Builder / Studio Web Agents", "d": "" },
+        { "t": "Conversational Agents", "d": "" },
+        { "t": "Deterministic + agentic orchestration", "d": "Maestro / BPMN" },
+        { "t": "MCP servers", "d": "" },
+        { "t": "ScreenPlay", "d": "Promptable Studio actions" },
+        { "t": "IXP", "d": "Intelligent Extraction & Processing" },
+        { "t": "DeepRAG", "d": "" }
+      ],
+      "ai": [
+        { "t": "Fully autonomous coding and computer-use agents", "d": "ChatGPT Agent Mode, Gemini Project Mariner, Claude Computer Use" },
+        { "t": "Agent-to-Agent (A2A) protocol introduced", "d": "" }
+      ],
+      "demos": [
+        { "id": "d61", "title": "UiPath ScreenPlay · self-healing automation", "scenario": "A target UI changes overnight — the automation adapts instead of failing.", "steps": ["Prompted step", "Live screen understanding", "Self-healed action"], "videoUrl": null, "hood": "Instead of a hard-coded selector, the step is described in plain language (“click Submit on the invoice form”). At run time a model looks at the live screen and finds the target, so a moved button or renamed field no longer breaks the robot — the automation heals itself." },
+        { "id": "d62", "title": "ChatGPT Agent Mode", "scenario": "Give it a goal, not a workflow: the agent operates the browser itself.", "steps": ["Goal prompt", "Agent plans", "Browser actions"], "videoUrl": null, "hood": "Given only a goal, the agent opens its own browser, plans the steps, clicks, types and reads pages, and asks for confirmation before anything irreversible. No workflow was designed in advance." }
+      ]
+    },
+    {
+      "years": "2026",
+      "short": "'26",
+      "title": "“The Year of the Harness” / “Almost-AGI” Era",
+      "context": "UNIFIED FIELD: reliable harnesses, guardrails, and long-horizon multi-agent orchestration mature for enterprise work.",
+      "merged": true,
+      "badge": "Unified field",
+      "rpaSub": "Enterprise automation",
+      "aiSub": "Autonomous execution",
+      "rpa": [
+        { "t": "Multi-channel conversational agents", "d": "" },
+        { "t": "Fully autonomous coding agents inside UiPath Studio", "d": "" },
+        { "t": "Agent escalations & Human-in-the-Loop", "d": "HITL" },
+        { "t": "AI-assisted process discovery & documentation", "d": "UiPath Cartographer" },
+        { "t": "One-time prompted automations", "d": "UiPath Delegate" },
+        { "t": "LLM-as-a-judge guardrails & testing", "d": "" },
+        { "t": "Voice agents", "d": "" }
+      ],
+      "ai": [
+        { "t": "Computer-use agents for virtually any desktop/browser action", "d": "" },
+        { "t": "Long-horizon tasks", "d": "" },
+        { "t": "Agent swarms", "d": "" },
+        { "t": "Orchestrator agents & specialized subagents", "d": "" }
+      ],
+      "demos": [
+        { "id": "d71", "title": "UiPath Delegate · one-time prompted automation", "scenario": "A task that happens exactly once — automated anyway, from a single prompt.", "steps": ["Plain-English ask", "Generated automation", "One-off run"], "videoUrl": null, "hood": "The one-off task is described in plain English. The platform generates and runs an automation on the spot — no Studio project, no deployment — which is ideal when building a full robot would never pay back." },
+        { "id": "d72", "title": "Live browser AI agent", "scenario": "Claude in Chrome / Gemini in Antigravity completing a multi-step web task, live.", "steps": ["Goal", "Reads the page", "Acts across tabs"], "videoUrl": null, "hood": "An AI agent inside the browser reads the page you are on, reasons across tabs, fills forms and navigates sites to finish a multi-step task — pausing for a human when it is unsure." }
+      ]
+    }
+  ]
+}
