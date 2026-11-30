@@ -42,7 +42,7 @@ Tips:
 ## Images
 
 - `public/images/marius-portrait.jpg` — portrait (rendered in B&W by CSS).
-- `public/images/feaa-logo.png` — **FEAA logo, upload this file** (from https://www.feaa.uaic.ro/wp-content/uploads/2016/10/RGB-2.png). Until it exists a typographic “FEAA · UAIC Iași” badge is shown.
+- `public/images/feaa-logo.png` — FEAA logo (shown on a white plate in both themes; if the file is ever missing a typographic “FEAA · UAIC Iași” badge appears instead).
 - `src/assets/automatify-logo-ink.png` — Automatify logo (inverted automatically in dark mode).
 
 ## Local development
