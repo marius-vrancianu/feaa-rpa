@@ -16,7 +16,7 @@ One responsive layout serves the lecturer on the classroom screen and students o
 
 ## Presenting
 
-On `/`: **← / →** or **J / K** jump between sections and eras, **T** toggles RPA IS / ISN’T, **Esc** closes any modal. The **QR** button in the top bar shows a scannable link to the site.
+On `/`: **← / →** jump between sections and eras, **T** toggles RPA IS / ISN’T, **Esc** closes any modal. The **QR** button in the top bar shows a scannable link to the site, and **Back to top ↑** in the footer of every page returns to the top.
 
 ## Editing content each semester (no local tools needed)
 

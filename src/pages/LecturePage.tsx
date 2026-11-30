@@ -130,8 +130,8 @@ export function LecturePage() {
     const onKey = (e: KeyboardEvent) => {
       if (isTypingTarget(e) || modalOpen) return;
       const k = e.key;
-      if (k === 'ArrowRight' || k === 'j' || k === 'J') { e.preventDefault(); step(1); }
-      else if (k === 'ArrowLeft' || k === 'k' || k === 'K') { e.preventDefault(); step(-1); }
+      if (k === 'ArrowRight') { e.preventDefault(); step(1); }
+      else if (k === 'ArrowLeft') { e.preventDefault(); step(-1); }
       else if (k === 't' || k === 'T') setConcept(c => (c === 'is' ? 'isnt' : 'is'));
     };
     window.addEventListener('keydown', onKey);
@@ -139,6 +139,13 @@ export function LecturePage() {
   }, [step, modalOpen]);
 
   useEffect(() => () => window.clearTimeout(capT.current), []);
+
+  // Reserve room under the footer so the fixed shortcut pill never covers it.
+  const showHint = wide && !hintDismissed;
+  useEffect(() => {
+    document.body.classList.toggle('has-kbd-hint', showHint);
+    return () => document.body.classList.remove('has-kbd-hint');
+  }, [showHint]);
 
   const tickCaptcha = () => {
     if (captcha === 'checking') return;
@@ -322,9 +329,9 @@ export function LecturePage() {
         </nav>
       )}
 
-      {wide && !hintDismissed && (
+      {showHint && (
         <div className="kbd-hint">
-          <span><kbd>← →</kbd> / <kbd>J K</kbd> sections · <kbd>T</kbd> is / isn’t · <kbd>Esc</kbd> close</span>
+          <span><kbd>← →</kbd> sections · <kbd>T</kbd> is / isn’t · <kbd>Esc</kbd> close</span>
           <button onClick={() => setHintDismissed(true)} aria-label="Hide keyboard hints">×</button>
         </div>
       )}
