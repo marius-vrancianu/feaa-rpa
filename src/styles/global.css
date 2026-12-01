@@ -82,6 +82,11 @@ kbd { font-family: var(--font-mono); }
 .site-hdr__in { max-width: 1280px; margin: 0 auto; padding: 8px var(--gutter); display: flex; align-items: center; gap: 12px; }
 .brand { display: flex; align-items: center; gap: 12px; text-decoration: none; min-height: 44px; color: var(--ink); }
 .brand img { height: 22px; width: auto; display: block; filter: var(--logo-filter); }
+.brand-mark { display: block; }
+.brand-mark .bm-ink { fill: var(--ink); }
+.brand-mark .bm-x { stroke: var(--ink-2); }
+.brand-mark .bm-feaa { fill: #8a2830; }
+[data-theme="dark"] .brand-mark .bm-feaa { fill: #b23a44; }
 .badge-mono {
   font-family: var(--font-mono); font-size: 11.5px; letter-spacing: .08em; text-transform: uppercase; padding: 3px 8px;
   border: 1px solid var(--line-2); border-radius: 4px; color: var(--ink-2); white-space: nowrap;

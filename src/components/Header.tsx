@@ -1,7 +1,7 @@
 import { useEffect, useRef, useState } from 'react';
 import { Link, NavLink, useLocation } from 'react-router-dom';
 import { useApp } from './AppContext';
-import { AutomatifyLogo } from './Logos';
+import { BrandMark } from './BrandMark';
 
 export const NAV = [
   { to: '/', label: 'The Lecture' },
@@ -54,9 +54,8 @@ export function Header() {
   return (
     <header ref={ref} className="site-hdr">
       <div className="site-hdr__in">
-        <Link to="/" className="brand" aria-label="FEAA RPA lecture — home">
-          <AutomatifyLogo height={22} alt="Automatify" />
-          <span className="badge-mono">FEAA Lecture</span>
+        <Link to="/" className="brand" aria-label="Automatify × FEAA lecture — home">
+          <BrandMark height={28} />
         </Link>
         <div className="hdr-tools">
           <button className="qr-btn" onClick={openQr} aria-label="Show QR code for this site">
