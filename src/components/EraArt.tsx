@@ -14,15 +14,30 @@ export function EraArt({ art, start }: { art: Art[]; start: number }) {
   const ref = useRef<HTMLDivElement>(null);
   const [shown, setShown] = useState(false);
 
+  // Reveal once the era above (the <article> holding this row) has scrolled up to the top of the
+  // window, just under the sticky header and the era pill bar, the spot ←/→ jumps land on.
+  // The row must also be on screen, so on tall phone eras the fade is not spent out of view.
   useEffect(() => {
     const el = ref.current;
-    if (!el) return;
-    if (typeof IntersectionObserver === 'undefined') { setShown(true); return; }
-    const io = new IntersectionObserver(([e]) => {
-      if (e.isIntersecting) { setShown(true); io.disconnect(); }
-    }, { rootMargin: '0px 0px -50% 0px', threshold: 0.6 });
-    io.observe(el);
-    return () => io.disconnect();
+    const era = el?.closest('.era');
+    if (!el || !era) return;
+    let raf = 0;
+    const check = () => {
+      raf = 0;
+      const hdr = document.querySelector('.site-hdr')?.getBoundingClientRect().bottom ?? 0;
+      const pill = document.querySelector('.pillbar')?.getBoundingClientRect().height ?? 0;
+      const line = hdr + pill + 24;
+      const eraTop = era.getBoundingClientRect().top;
+      const r = el.getBoundingClientRect();
+      const onScreen = r.top < window.innerHeight && r.bottom > hdr;
+      if (eraTop <= line && onScreen) { setShown(true); off(); }
+    };
+    const onScroll = () => { if (!raf) raf = requestAnimationFrame(check); };
+    const off = () => { window.removeEventListener('scroll', onScroll); window.removeEventListener('resize', onScroll); };
+    window.addEventListener('scroll', onScroll, { passive: true });
+    window.addEventListener('resize', onScroll);
+    check();
+    return () => { off(); if (raf) cancelAnimationFrame(raf); };
   }, []);
 
   return (
