@@ -1,4 +1,4 @@
-/* Automatify brand tokens. Base palette: orange #d45f2a, off-white #ededeb,
+/* Automatify brand tokens. Base palette (from automatify.ch): coral #e4541c, off-white #ededeb,
    ink #1a1714, grey #59534b, RPA blue #3771ae. The *-ink variants are darker
    so small text meets WCAG AA (4.5:1) on the off-white background. */
 :root {
@@ -12,8 +12,8 @@
   --rpa: #3771ae;
   --rpa-ink: #2d6099;
   --rpa-soft: #dde6f0;
-  --ai: #d45f2a;
-  --ai-ink: #a84a1e;
+  --ai: #e4541c;
+  --ai-ink: #bc430e; /* Automatify coral-deep #c4460f, 4% darker to reach WCAG AA on #ededeb */
   --ai-soft: #f5e2d8;
   --on-ink: #ffffff;
   --logo-filter: none;
@@ -36,7 +36,7 @@
   --rpa: #6c9fd8;
   --rpa-ink: #8db5e3;
   --rpa-soft: #1f2b3a;
-  --ai: #d45f2a;
+  --ai: #e4541c;
   --ai-ink: #ec8a5a;
   --ai-soft: #3a2418;
   --on-ink: #1a1714;

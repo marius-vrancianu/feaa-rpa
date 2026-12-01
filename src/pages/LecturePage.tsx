@@ -307,7 +307,7 @@ export function LecturePage() {
         <div className="wrap swarm__in">
           <div className="swarm__top">
             <div>
-              <div className="eyebrow" style={{ color: '#d45f2a' }}>2026 → · What comes next</div>
+              <div className="eyebrow" style={{ color: '#e4541c' }}>2026 → · What comes next</div>
               <h2 id="swarm-h">Robots and agents, <span className="hot">working as one swarm.</span></h2>
             </div>
             <div aria-hidden="true" className="swarm__stat">{swarmStat}</div>
