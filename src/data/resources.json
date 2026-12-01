@@ -37,19 +37,21 @@
       "id": "ms",
       "name": "MS Power Platform",
       "steps": [
-        "Sign up with a personal or university Microsoft account at [powerautomate.microsoft.com](https://powerautomate.microsoft.com/en-us/pricing) (Free / Try Free plan).",
+        "On Windows 10/11, open **Power Automate** (built into Windows 11; free from the Microsoft Store on Windows 10) and sign in with a personal or university Microsoft account to build desktop flows (RPA) for free.",
+        "For cloud flows, sign in at [make.powerautomate.com](https://make.powerautomate.com) with your university account. The free plan covers standard connectors; premium connectors and triggering desktop flows from the cloud need a trial or paid licence.",
         "Start the structured learning paths at [Microsoft Learn · Power Platform](https://learn.microsoft.com/en-us/training/powerplatform/)."
       ],
-      "requirements": "A browser for Cloud Flows; Windows for Power Automate Desktop."
+      "requirements": "Desktop: Windows 10/11, 2-core 1 GHz+ CPU, 1 GB disk (recommended: 4 cores, 4 GB RAM, 2 GB disk); the Microsoft Store version needs no admin rights. Windows Home editions can’t trigger desktop flows from the cloud. Cloud flows need only a browser."
     },
     {
       "id": "aa",
       "name": "Automation Anywhere",
       "steps": [
-        "Register for [Community Edition](https://www.automationanywhere.com/products/enterprise/community-edition) — a 100% cloud-based IDE.",
-        "Follow courses at [Automation Anywhere University](https://university.automationanywhere.com/) and join the community at [A-People](https://apeople.automationanywhere.com)."
+        "Register for [Community Edition](https://www.automationanywhere.com/products/enterprise/community-edition) — a free, 100% cloud-based IDE, no credit card needed.",
+        "To run bots on your own PC, install the lightweight **Bot Agent** from the Control Room and register the device.",
+        "Follow courses at [Automation Anywhere University](https://university.automationanywhere.com/) and join the [Pathfinder Community](https://community.automationanywhere.com/)."
       ],
-      "requirements": "A modern browser and a stable internet connection."
+      "requirements": "Building: a modern browser on Windows or Mac. Running bots: the Bot Agent on 64-bit Windows. Community Edition includes up to 100 Document Automation pages per month."
     }
   ],
   "localLlms": {
