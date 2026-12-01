@@ -23,6 +23,10 @@
     },
     {
       "years": "2000s – Early 2010s",
+      "art": [
+        { "src": "images/eras/erp.svg" },
+        { "src": "images/eras/laptop-work.svg" }
+      ],
       "short": "'00s–'10s",
       "title": "ERP, CRM & Web Portals",
       "context": "Core business operations consolidate into monolithic client-server ERPs/CRMs (SAP, Oracle, Siebel) and browser-based internal apps.",
