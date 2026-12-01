@@ -17,9 +17,9 @@
   },
   "apaPlatforms": [
     { "name": "UiPath Agentic Automation", "text": "Maestro (BPMN + multi-agent orchestration), ScreenPlay, Agent Builder, Cartographer, Delegate." },
-    { "name": "OpenAI — ChatGPT Agent Mode & AgentKit", "text": "Browser-capable autonomous task execution, plus a developer SDK for tool use and evals." },
-    { "name": "Google — Gemini Agent / Chrome / Antigravity", "text": "Workspace and Chrome browser automation with long-context document and code reasoning." },
-    { "name": "Anthropic — Claude Computer Use, Cowork & Dispatch", "text": "Vision-driven GUI execution against arbitrary software, plus desktop delegation and cross-system orchestration." },
+    { "name": "OpenAI — ChatGPT Work & Agents SDK", "text": "Long-running autonomous agent across connected apps, files and a cloud browser (replaced Agent Mode in 2026), plus the Agents SDK for developers." },
+    { "name": "Google — Gemini Tasks, Chrome Auto Browse & Antigravity", "text": "Always-on Gemini agent (formerly Gemini Agent, then Spark) working across Workspace and the web, Chrome auto browse, and Antigravity’s agent IDE, CLI and SDK for developers." },
+    { "name": "Anthropic — Claude Computer Use, Cowork & Dispatch", "text": "Vision-driven GUI execution against arbitrary desktop software; Cowork runs long tasks in the cloud, and Dispatch hands them off from your phone." },
     { "name": "Microsoft Copilot Studio", "text": "Enterprise low-code conversational and autonomous agents across the Microsoft ecosystem." }
   ],
   "guides": [
