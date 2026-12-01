@@ -10,8 +10,7 @@
     "items": [
       { "t": "Artificial Intelligence", "d": "…although AI is increasingly bolted on top." },
       { "t": "Physical robotics", "d": "…despite the name and the stock-photo cyborgs." },
-      { "t": "Database or API integration", "d": "…yet — that is standard backend engineering." },
-      { "t": "Purely a management initiative", "d": "…albeit it lives or dies by business sponsorship." }
+      { "t": "Database or API integration", "d": "…yet — that is standard backend engineering." }
     ],
     "quoteLead": "Think of RPA as the hot glue, the cement, and",
     "quoteAccent": "the duct tape of the digital workplace."
