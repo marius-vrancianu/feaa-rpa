@@ -34,6 +34,7 @@ All lecture content lives in `src/data/`. Open a file on GitHub, click the ✏�
 
 Tips:
 - **Demos:** set `"videoUrl"` to a YouTube video id (the part after `watch?v=`) and `"start"` to the start time in seconds to show a **▶ Watch demo** card; use `null` for a **● Live in lecture** card that expands the `"hood"` text.
+- **Era illustrations:** drop a one-colour SVG into `public/images/eras/` and list it in that era's `"art"` array in `timeline.json`, e.g. `{ "src": "images/eras/terminal-window.svg", "scale": 0.8 }` (`scale` is optional). Illustrations show in the gap after the era, alternate left/right on desktop, and are recoloured to the theme ink automatically. The fade-in is set once by the `--art-reveal-*` variables in `src/styles/lecture.css`.
 - In `resources.json`, text supports `**bold**` and `[link text](https://…)`.
 - Presets in `feasibility.json` list 10 answers in criterion order: `1` = Yes, `0` = No.
 - The verdict rules themselves are in `src/lib/feasibility.ts`.

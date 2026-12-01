@@ -107,6 +107,46 @@
   .lane.ai { grid-column: 3; }
   .full { grid-column: 1 / -1; }
 }
+/* ---------- era illustrations (EraArt) ----------
+   One reveal animation for every illustration: change it here.
+   --art-reveal-shift: start offset (0 = plain fade); --art-reveal-stagger: delay between illustrations in one gap. */
+:root {
+  --art-reveal-duration: 600ms;
+  --art-reveal-ease: cubic-bezier(.2, .7, .2, 1);
+  --art-reveal-shift: 16px;
+  --art-reveal-stagger: 180ms;
+  --art-size: clamp(96px, 26vw, 120px);
+}
+@media (min-width: 900px) { :root { --art-size: clamp(120px, 11vw, 160px); } }
+.era.has-art { padding-bottom: 8px; }
+.era-art {
+  grid-column: 2; display: flex; flex-wrap: wrap; align-items: flex-end; gap: 20px 28px;
+  padding: 28px 0 8px 12px; min-height: var(--art-size); pointer-events: none;
+}
+.era-art__img {
+  display: block; width: var(--art-size); height: calc(var(--art-size) * var(--s, 1)); max-width: 100%;
+  background: var(--ink);
+  -webkit-mask-repeat: no-repeat; mask-repeat: no-repeat;
+  -webkit-mask-position: center; mask-position: center;
+  -webkit-mask-size: contain; mask-size: contain;
+  opacity: 0; transform: translateY(var(--art-reveal-shift));
+  transition: opacity var(--art-reveal-duration) var(--art-reveal-ease), transform var(--art-reveal-duration) var(--art-reveal-ease);
+  transition-delay: calc(var(--k, 0) * var(--art-reveal-stagger));
+}
+.era-art.is-in .era-art__img { opacity: 1; transform: none; }
+@media (min-width: 900px) {
+  .era-art {
+    grid-column: 1 / -1; display: grid; grid-template-columns: minmax(0, 1fr) 200px minmax(0, 1fr);
+    padding: 32px 0 12px;
+  }
+  .era-art__img.left { grid-column: 1; justify-self: center; }
+  .era-art__img.right { grid-column: 3; justify-self: center; }
+  /* two on the same side stack in the next row */
+  .era-art__img { grid-row: auto; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .era-art__img { opacity: 1; transform: none; transition: none; }
+}
 @media (min-width: 1360px) { .era { scroll-margin-top: calc(var(--hdr-h) + 4px); } }
 .track-card { box-shadow: var(--shadow); overflow: hidden; }
 .track-card__bar { height: 3px; }

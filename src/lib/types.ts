@@ -14,6 +14,14 @@ export interface Demo {
   hood?: string;
 }
 
+/** A decorative one-colour SVG shown after an era (see EraArt). */
+export interface EraArt {
+  /** Path under public/, e.g. "images/eras/terminal-window.svg". */
+  src: string;
+  /** Optional size multiplier, e.g. 0.8 for a visually heavy illustration. */
+  scale?: number;
+}
+
 export interface Era {
   years: string;
   short: string;
@@ -26,6 +34,7 @@ export interface Era {
   rpa: Item[];
   ai: Item[];
   demos: Demo[];
+  art?: EraArt[];
 }
 
 export type Flag = [kind: 'agent' | 'ai' | 'caution' | 'driver', text: string];

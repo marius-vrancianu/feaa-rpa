@@ -2,6 +2,10 @@
   "eras": [
     {
       "years": "1980s – 1990s",
+      "art": [
+        { "src": "images/eras/old-computer-1980.svg" },
+        { "src": "images/eras/terminal-window.svg", "scale": 0.8 }
+      ],
       "short": "'80s–'90s",
       "title": "Personal Computing & GUI Advent",
       "context": "PCs and GUIs go mainstream; office suites replace paper ledgers.",

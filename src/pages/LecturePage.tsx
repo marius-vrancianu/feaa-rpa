@@ -2,6 +2,7 @@ import { useCallback, useEffect, useLayoutEffect, useRef, useState } from 'react
 import { Link } from 'react-router-dom';
 import { useApp } from '../components/AppContext';
 import { DemoCard } from '../components/DemoCard';
+import { EraArt } from '../components/EraArt';
 import { AutomatifyLogo, FeaaLogo } from '../components/Logos';
 import { RobotScene, type CaptchaState } from '../components/RobotScene';
 import { SwarmCanvas } from '../components/SwarmCanvas';
@@ -295,7 +296,7 @@ export function LecturePage() {
         <div className="wrap tl-wrap">
           <div ref={tlRef} className="tl">
             {geo && <TimelineRails geo={geo} {...prog} animate={!reduced} />}
-            {eras.map((e, i) => <EraArticle key={i} era={e} i={i} setRef={el => { eraEls.current[i] = el; }} demoCard={demoCard} />)}
+            {eras.map((e, i) => <EraArticle key={i} era={e} i={i} artStart={ART_START[i]} setRef={el => { eraEls.current[i] = el; }} demoCard={demoCard} />)}
           </div>
         </div>
       </section>
@@ -339,12 +340,15 @@ export function LecturePage() {
   );
 }
 
-function EraArticle({ era, i, setRef, demoCard }: {
-  era: Era; i: number; setRef: (el: HTMLElement | null) => void; demoCard: (d: Demo, k: number, n: number) => React.ReactNode;
+/** Running index of each era's first illustration, so sides keep alternating across eras. */
+const ART_START = eras.reduce<number[]>((acc, _e, i) => (acc.push(i ? acc[i - 1] + (eras[i - 1].art?.length ?? 0) : 0), acc), []);
+
+function EraArticle({ era, i, artStart, setRef, demoCard }: {
+  era: Era; i: number; artStart: number; setRef: (el: HTMLElement | null) => void; demoCard: (d: Demo, k: number, n: number) => React.ReactNode;
 }) {
   const merged = !!era.merged, n = era.demos.length, hid = 'era-h-' + i;
   return (
-    <article ref={setRef} aria-labelledby={hid} className={'era' + (merged ? ' merged' : '')}>
+    <article ref={setRef} aria-labelledby={hid} className={'era' + (merged ? ' merged' : '') + (era.art?.length ? ' has-art' : '')}>
       <header className="era__hdr">
         <div className="era__meta">
           <span>Era {String(i + 1).padStart(2, '0')}</span>
@@ -382,6 +386,7 @@ function EraArticle({ era, i, setRef, demoCard }: {
           {n > 0 && <div className="demo-grid">{era.demos.map((d, k) => demoCard(d, k, n))}</div>}
         </div>
       )}
+      {!!era.art?.length && <EraArt art={era.art} start={artStart} />}
     </article>
   );
 }
