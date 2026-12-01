@@ -6,12 +6,12 @@
     { "name": "Automation Anywhere", "text": "Cloud-native Automation 360 with Bot Store and a strong agentic-AI push. Community Edition needs zero local install." }
   ],
   "gartner": {
-    "title": "Gartner Magic Quadrant for RPA · as of January 2025",
+    "title": "Gartner Magic Quadrant for Business Orchestration and Automation Technologies · as of August 2026",
     "quadrants": [
-      { "name": "Leaders", "vendors": "UiPath, Automation Anywhere, Microsoft, SS&C Blue Prism" },
-      { "name": "Challengers", "vendors": "Pegasystems, Appian, SAP" },
-      { "name": "Visionaries", "vendors": "ServiceNow, Salesforce" },
-      { "name": "Niche Players", "vendors": "Samsung SDS, Laiye, IBM, EvoluteIQ" }
+      { "name": "Leaders", "vendors": "Pega, Appian, UiPath, ServiceNow" },
+      { "name": "Challengers", "vendors": "IBM, Microsoft" },
+      { "name": "Visionaries", "vendors": "Workato, Camunda, Salesforce" },
+      { "name": "Niche Players", "vendors": "SAP, Boomi, Automation Anywhere, Amazon Web Services, Nintex, SS&C Blue Prism, OutSystems, Mendix, n8n, Flowable, Bizagi" }
     ],
     "note": "Notable open-source / scripting tools: AutoHotkey, Robot Framework."
   },
