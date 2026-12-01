@@ -2,7 +2,10 @@
 .team-tools { margin-top: 32px; display: flex; flex-wrap: wrap; align-items: center; gap: 12px 20px; }
 .team-tools .seg button { min-height: 46px; padding: 0 20px; letter-spacing: 0; }
 .team-cols { margin-top: 48px; display: flex; flex-wrap: wrap; gap: 40px 56px; align-items: flex-start; }
-.team-roles { flex: 1 1 340px; min-width: 0; position: sticky; top: calc(var(--hdr-h) + 16px); }
+.team-roles { flex: 1 1 340px; min-width: 0; }
+/* Stick the roles beside the pipeline only when the two columns sit side by side
+   (340 + 560 + 56 gap + 2 × 40 gutter ≈ 1036px); stacked on narrower screens they scroll normally. */
+@media (min-width: 1040px) { .team-roles { position: sticky; top: calc(var(--hdr-h) + 16px); } }
 .team-stages { flex: 1 1 560px; min-width: 0; }
 .col-h { margin: 0 0 14px; font-family: var(--font-mono); font-size: 13px; letter-spacing: .1em; text-transform: uppercase; color: var(--ink-2); font-weight: 500; }
 .role {
