@@ -71,6 +71,10 @@
     },
     {
       "years": "2022 – 2023",
+      "art": [
+        { "src": "images/eras/chip.svg" },
+        { "src": "images/eras/chatgpt.svg", "scale": 0.9 }
+      ],
       "short": "'22–'23",
       "title": "Generative AI Breakout",
       "context": "General-purpose generative AI enters mainstream business and developer workflows.",
