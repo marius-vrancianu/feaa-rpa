@@ -15,7 +15,8 @@ type Pt = [number, number];
  * The two-thread circuit: RPA (left, blue) and AI (right, orange) traces with 45° bends
  * step closer era by era, run into an "APA" chip at 2025, and leave it as a merged pair.
  * Parallel bus lines with vias, side stubs into the cards, and square solder pads add the
- * integrated-circuit look. pTop/pMerge (0–1) drive the draw-on-scroll stroke offset.
+ * integrated-circuit look. After the chip the pair twists into a double helix.
+ * pTop/pMerge (0–1) drive the draw-on-scroll progress.
  */
 export function TimelineRails({ geo, pTop, pMerge, activeEra, animate }: {
   geo: RailGeo; pTop: number; pMerge: number; activeEra: number; animate: boolean;
@@ -25,7 +26,7 @@ export function TimelineRails({ geo, pTop, pMerge, activeEra, animate }: {
   const pT = animate ? pTop : 1, pM = animate ? pMerge : 1;
   const on = (i: number) => !animate || activeEra >= i;
   const offs = wide ? [88, 70, 52, 36, 20, 15] : [11, 9, 7, 5, 4, 4];
-  const half = wide ? 22 : 10, sw = wide ? 3 : 2.5, main = wide ? 5 : 4;
+  const half = wide ? 22 : 10, sw = wide ? 3 : 2.5;
   const C: Record<number, string> = { [-1]: 'var(--rpa)', 1: 'var(--ai)' };
 
   const railPts = (sg: number): Pt[] => {
@@ -77,16 +78,43 @@ export function TimelineRails({ geo, pTop, pMerge, activeEra, animate }: {
     P('g' + sg, d, C[sg], sw, { opacity: .16 });
     P('l' + sg, d, C[sg], sw, { pathLength: 1, strokeDasharray: '1 1', strokeDashoffset: 1 - pT });
   });
-  // Merged pair leaving the chip.
+  // Merged pair leaving the chip, twisted into a double helix (DNA-like).
+  // Two opposite sine strands; each half-turn one is "in front" (full colour) and the
+  // other "behind" (dimmed), with faint base-pair rungs between them. The strands are
+  // drawn on with scroll by clipping at yLim (pMerge), so front/back layering still works.
   const mTop = ys[5] + half + 5, mEnd = H - 8;
-  [-1, 1].forEach(sg => {
-    const d = `M ${cx + sg * main} ${mTop} L ${cx + sg * main} ${mEnd}`;
-    P('mg' + sg, d, C[sg], sw, { opacity: .16 });
-    P('ml' + sg, d, C[sg], sw, { pathLength: 1, strokeDasharray: '1 1', strokeDashoffset: 1 - pM });
-  });
+  const A = wide ? 16 : 7, lambda = wide ? 132 : 72, step = 3;
+  const yLim = mTop + (mEnd - mTop) * pM;
+  const th = (y: number) => ((y - mTop) / lambda) * 2 * Math.PI;
+  // sg = -1 (RPA blue) starts on the left, +1 (AI orange) on the right, under their chip pins.
+  const hx = (sg: number, y: number) => cx + sg * A * Math.cos(th(y));
+  const front = (sg: number, y: number) => sg * Math.sin(th(y)) > 0;
+  const strandD = (sg: number, y0: number, y1: number) => {
+    const pts: Pt[] = [];
+    for (let y = y0; y < y1; y += step) pts.push([hx(sg, y), y]);
+    pts.push([hx(sg, y1), y1]);
+    return toD(pts);
+  };
+  [-1, 1].forEach(sg => P('mg' + sg, strandD(sg, mTop, mEnd), C[sg], sw, { opacity: .16 }));
+  // Half-turn segments, split where the strands are widest apart (that is where depth flips).
+  const segs: { sg: number; y0: number; y1: number; f: boolean }[] = [];
+  const halfT = lambda / 2;
+  for (let y0 = mTop; y0 < yLim; y0 += halfT) {
+    const y1 = Math.min(y0 + halfT, yLim), mid = (y0 + y1) / 2;
+    [-1, 1].forEach(sg => segs.push({ sg, y0, y1, f: front(sg, mid) }));
+  }
+  segs.filter(g => !g.f).forEach((g, n) => P(`mb${n}`, strandD(g.sg, g.y0, g.y1), C[g.sg], sw * .8, { opacity: .45 }));
+  // Base-pair rungs, skipped near the crossings where the strands meet.
+  for (let y = mTop + lambda / 16; y < mEnd; y += lambda / 8) {
+    const gap = Math.abs(hx(1, y) - hx(-1, y));
+    if (gap < A * .6) continue;
+    P(`rung${Math.round(y)}`, `M ${hx(-1, y).toFixed(1)} ${y.toFixed(1)} L ${hx(1, y).toFixed(1)} ${y.toFixed(1)}`,
+      'var(--ink-2)', wide ? 1.5 : 1, { opacity: y <= yLim ? .35 : .1 });
+  }
+  segs.filter(g => g.f).forEach((g, n) => P(`mf${n}`, strandD(g.sg, g.y0, g.y1), C[g.sg], sw));
   if (wide) [-1, 1].forEach(sg => {
-    const x = cx + sg * 15, y2 = ys[6] - 30, op = on(5) ? .6 : .18;
-    P('mb' + sg, `M ${x} ${mTop} L ${x} ${y2 - 24} L ${x + sg * 24} ${y2}`, C[sg], 1.25, { opacity: op });
+    const x = cx + sg * (A + 14), y2 = ys[6] - 30, op = on(5) ? .6 : .18;
+    P('mbus' + sg, `M ${x} ${mTop} L ${x} ${y2 - 24} L ${x + sg * 24} ${y2}`, C[sg], 1.25, { opacity: op });
     via('mbv' + sg, x + sg * 24, y2, C[sg], op);
   });
   // Side stubs from each trace into its era card.
