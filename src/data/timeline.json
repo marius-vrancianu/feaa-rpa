@@ -29,7 +29,7 @@
       ],
       "ai": [
         { "t": "Mature statistical OCR for clean print", "d": "Tesseract, 2005" },
-        { "t": "Classical ML for narrow tasks", "d": "e.g. fraud scoring" },
+        { "t": "Classical ML for narrow tasks", "d": "e.g. spam classification, autocorrect, fraud scoring" },
         { "t": "Rudimentary pixel-based computer vision", "d": "" },
         { "t": "Deep learning breakthrough for general CV", "d": "AlexNet, 2012" }
       ],
@@ -63,14 +63,14 @@
       "title": "Generative AI Breakout",
       "context": "General-purpose generative AI enters mainstream business and developer workflows.",
       "rpa": [
-        { "t": "UiPath GenAI integrations", "d": "" },
+        { "t": "UiPath GenAI integrations", "d": "GenAI → Document classification, OCR & data extraction can now be done via the same API endpoint" },
         { "t": "Clipboard AI", "d": "Smart copy-paste of whole documents and form filling" },
-        { "t": "Microsoft Copilot Studio", "d": "" }
+        { "t": "Microsoft Copilot Studio", "d": "1st gen. of agentic orchestration" }
       ],
       "ai": [
         { "t": "Transformer general-purpose chatbots", "d": "InstructGPT, GPT-3.5, ChatGPT" },
-        { "t": "Early coding assistants", "d": "GitHub Copilot, Cursor" },
-        { "t": "First tool-use experiments", "d": "" }
+        { "t": "Early coding assistants", "d": "GitHub Copilot, Cursor (simply syntax prediction)" },
+        { "t": "Multimodal AI and first tool-use experiments", "d": "" }
       ],
       "demos": [
         { "id": "d41", "lane": "ai", "title": "Toy HR resume parsing", "scenario": "HR receives scanned CVs; every candidate must end up in the ERP.", "steps": ["Scanned CV", "OCR + GPT NER", "ERP UI fill"], "videoUrl": null, "hood": "The scanned CV is OCR’d into raw text. That text goes to the OpenAI GPT API with a strict schema, which returns structured entities — name, contact, skills, last employer. A classic deterministic robot then types those fields into the ERP screen through ordinary UI selectors. AI reads; RPA writes." }
@@ -83,16 +83,15 @@
       "context": "Reasoning models, standardized tool protocols, and enterprise RAG move from labs into production previews.",
       "rpa": [
         { "t": "UiPath Autopilot for Developers", "d": "Info retrieval and an early coding agent in Studio" },
-        { "t": "PDF-to-Apps", "d": "" },
-        { "t": "Automated coded test generation", "d": "" },
-        { "t": "AI Trust Center & Context Grounding", "d": "RAG indexing" }
+        { "t": "Automated coded test generation", "d": "Map your app then describe what you want to test against it in natural language, Autopilot builds it!" },
+        { "t": "AI Trust Center & Context Grounding", "d": "1st gen. of business data RAG indexing" }
       ],
       "ai": [
-        { "t": "Reasoning / chain-of-thought models", "d": "OpenAI o1-preview" },
-        { "t": "Model Context Protocol (MCP) introduced", "d": "" },
-        { "t": "Early computer-use & autonomous coding experiments", "d": "" },
         { "t": "Enforceable structured outputs in LLM APIs", "d": "" },
-        { "t": "RAG reaches state of the art", "d": "" }
+        { "t": "RAG reaches state of the art", "d": "" },
+        { "t": "Reasoning / chain-of-thought models", "d": "OpenAI o1-preview" },
+        { "t": "Early computer-use & autonomous coding experiments", "d": "" },
+        { "t": "Model Context Protocol (MCP) introduced", "d": "" }
       ],
       "demos": []
     },
