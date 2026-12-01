@@ -1,7 +1,7 @@
 {
   "_comment": "Text fields support **bold** and [link text](https://url) markup.",
   "rpaLeaders": [
-    { "name": "UiPath", "text": "Romanian-founded global leader (NYSE: PATH). Mature end-to-end suite — Studio, Orchestrator, Action Center, Document Understanding, Maestro, ScreenPlay, Autopilot — with deep .NET (C#/VB.NET) extensibility." },
+    { "name": "UiPath", "text": "Romanian-founded global leader (NYSE: PATH). Mature end-to-end suite with cloud and desktop IDEs for classic Robotic Process Automation, Agentic Process Automation, Agentic Orchestration or hybrid approaches. It has pivoted strongly from RPA → APA in recent years and is the best all-round platform for any kind of automation requirement." },
     { "name": "Microsoft Power Automate", "text": "Part of Power Platform, woven into Microsoft 365, Azure, Dataverse and Copilot Studio. Cloud flows for SaaS/APIs, Desktop flows for legacy GUIs." },
     { "name": "Automation Anywhere", "text": "Cloud-native Automation 360 with Bot Store and a strong agentic-AI push. Community Edition needs zero local install." }
   ],
