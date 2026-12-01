@@ -12,7 +12,7 @@ export function ResourcesPage() {
       <div className="eyebrow">Platforms &amp; Start</div>
       <h1 className="page-h1">The landscape — <span className="accent">and your first bot.</span></h1>
 
-      <h2 className="res-h rpa">[RPA] The Big 3 enterprise leaders</h2>
+      <h2 className="res-h rpa">[RPA] The Big 3 RPA platforms</h2>
       <div className="grid-300">
         {R.rpaLeaders.map(v => <div key={v.name} className="card vendor"><div className="vendor__n">{v.name}</div><div className="vendor__t">{v.text}</div></div>)}
       </div>
