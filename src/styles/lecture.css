@@ -111,7 +111,7 @@
    One reveal animation for every illustration: change it here.
    --art-reveal-shift: start offset (0 = plain fade); --art-reveal-stagger: delay between illustrations in one gap. */
 :root {
-  --art-reveal-duration: 600ms;
+  --art-reveal-duration: 1800ms;
   --art-reveal-ease: cubic-bezier(.2, .7, .2, 1);
   --art-reveal-shift: 16px;
   --art-reveal-stagger: 180ms;
