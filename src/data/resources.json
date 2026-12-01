@@ -29,10 +29,9 @@
       "steps": [
         "Create a free account at [cloud.uipath.com](https://cloud.uipath.com).",
         "Download and install **UiPath Studio Community Edition** — perpetually free for educational and individual use.",
-        "Choose **StudioX** (business / no-code) or **Studio** (developer / pro).",
         "Sign in with the same account at [academy.uipath.com](https://academy.uipath.com) and build your first bot in minutes."
       ],
-      "requirements": "Windows, 4 GB+ RAM, 5 GB disk. Studio Web runs cross-platform in the browser."
+      "requirements": "Windows on x64 (no ARM). Minimum: 2-core 1.8 GHz CPU, 8 GB RAM, ~4.5 GB disk. Recommended: 4-core 2.4 GHz CPU, 12 GB RAM. Studio Web runs cross-platform in the browser."
     },
     {
       "id": "ms",
