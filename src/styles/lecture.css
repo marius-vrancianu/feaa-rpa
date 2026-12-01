@@ -1,5 +1,5 @@
 /* ---------- hero ---------- */
-.hero { padding-top: clamp(56px, 11vh, 132px); padding-bottom: clamp(56px, 10vh, 112px); }
+.hero { padding-top: clamp(20px, 3vh, 32px); padding-bottom: clamp(24px, 4vh, 40px); }
 .hero__eyebrow { display: flex; flex-wrap: wrap; align-items: center; gap: 6px 12px; }
 .hero h1 { margin: 26px 0 0; font-size: clamp(44px, 7.8vw, 124px); line-height: .98; letter-spacing: -.045em; font-weight: 700; max-width: 14ch; text-wrap: balance; }
 .hero h1 .accent {
