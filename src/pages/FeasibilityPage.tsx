@@ -52,7 +52,7 @@ export function FeasibilityPage() {
   return (
     <main id="main" className="page-main">
       <div className="eyebrow">Feasibility Matrix</div>
-      <h1 className="page-h1">Bot, agent — <span className="accent">or neither?</span></h1>
+      <h1 className="page-h1">Bot, agent, <span className="accent">neither or both?</span></h1>
       <p className="lede" style={{ maxWidth: '56ch' }}>Score a real or hypothetical process against 10 criteria. The verdict updates live — in under a minute.</p>
 
       <div className="presets">
