@@ -114,7 +114,7 @@
   --art-reveal-duration: 1800ms;
   --art-reveal-ease: cubic-bezier(.2, .7, .2, 1);
   --art-reveal-shift: 16px;
-  --art-reveal-stagger: 180ms;
+  --art-reveal-stagger: 540ms;
   --art-size: clamp(96px, 26vw, 120px);
 }
 @media (min-width: 900px) { :root { --art-size: clamp(120px, 11vw, 160px); } }

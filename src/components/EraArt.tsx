@@ -20,7 +20,7 @@ export function EraArt({ art, start }: { art: Art[]; start: number }) {
     if (typeof IntersectionObserver === 'undefined') { setShown(true); return; }
     const io = new IntersectionObserver(([e]) => {
       if (e.isIntersecting) { setShown(true); io.disconnect(); }
-    }, { rootMargin: '0px 0px -25% 0px', threshold: 0.6 });
+    }, { rootMargin: '0px 0px -50% 0px', threshold: 0.6 });
     io.observe(el);
     return () => io.disconnect();
   }, []);
