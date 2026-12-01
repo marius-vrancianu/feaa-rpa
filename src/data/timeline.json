@@ -106,26 +106,27 @@
       "aiSub": "Frontier",
       "rpa": [
         { "t": "Self-healing automations", "d": "" },
-        { "t": "Agent Builder / Studio Web Agents", "d": "" },
+        { "t": "UiPath Agent Builder / Studio Web Agents", "d": "" },
         { "t": "Conversational Agents", "d": "" },
-        { "t": "Deterministic + agentic orchestration", "d": "Maestro / BPMN" },
+        { "t": "Deterministic + agentic orchestration", "d": "UiPath Maestro / BPMN" },
         { "t": "MCP servers", "d": "" },
-        { "t": "ScreenPlay", "d": "Promptable Studio actions" },
-        { "t": "IXP", "d": "Intelligent Extraction & Processing" },
-        { "t": "DeepRAG", "d": "" }
+        { "t": "UiPath ScreenPlay", "d": "Promptable Studio actions" },
+        { "t": "UiPath IXP and DeepRAG", "d": "Intelligent Extraction & Processing" }
       ],
       "ai": [
-        { "t": "Fully autonomous coding and computer-use agents", "d": "ChatGPT Agent Mode, Gemini Project Mariner, Claude Computer Use" },
+        { "t": "Mature GenAI tool-use & function calling", "d": "" },
+        { "t": "Fully autonomous coding agents", "d": "" },
+        { "t": "Better computer-use agents", "d": "Claude Computer Use, ChatGPT Operator & Agent Mode, Gemini Project Mariner — still brittle sometimes but expanding to longer tasks" },
         { "t": "Agent-to-Agent (A2A) protocol introduced", "d": "" }
       ],
       "demos": [
         { "id": "d61", "title": "UiPath ScreenPlay · self-healing automation", "scenario": "A target UI changes overnight — the automation adapts instead of failing.", "steps": ["Prompted step", "Live screen understanding", "Self-healed action"], "videoUrl": null, "hood": "Instead of a hard-coded selector, the step is described in plain language (“click Submit on the invoice form”). At run time a model looks at the live screen and finds the target, so a moved button or renamed field no longer breaks the robot — the automation heals itself." },
-        { "id": "d62", "title": "ChatGPT Agent Mode", "scenario": "Give it a goal, not a workflow: the agent operates the browser itself.", "steps": ["Goal prompt", "Agent plans", "Browser actions"], "videoUrl": null, "hood": "Given only a goal, the agent opens its own browser, plans the steps, clicks, types and reads pages, and asks for confirmation before anything irreversible. No workflow was designed in advance." }
+        { "id": "d62", "title": "ChatGPT Agent Mode", "scenario": "Describe the workflow step by step in plain language — no selectors, no code — and the agent operates the browser itself.", "steps": ["Steps in plain language", "Agent follows them", "Browser actions"], "videoUrl": null, "hood": "In 2025 computer-use agents still needed a map: a bare goal often sent them off track. So the workflow is still written out, just as numbered steps in natural language (“open the supplier portal, search for the invoice number, download the PDF…”). The agent opens its own browser and carries out each step — clicking, typing and reading pages — and asks for confirmation before anything irreversible. Nobody built selectors or a flowchart, but a human still designed the workflow. Goal-only delegation arrives in 2026." }
       ]
     },
     {
-      "years": "2026",
-      "short": "'26",
+      "years": "2026+",
+      "short": "'26+",
       "title": "“The Year of the Harness” / “Almost-AGI” Era",
       "context": "UNIFIED FIELD: reliable harnesses, guardrails, and long-horizon multi-agent orchestration mature for enterprise work.",
       "merged": true,
@@ -135,15 +136,16 @@
       "rpa": [
         { "t": "Multi-channel conversational agents", "d": "" },
         { "t": "Fully autonomous coding agents inside UiPath Studio", "d": "" },
-        { "t": "Agent escalations & Human-in-the-Loop", "d": "HITL" },
+        { "t": "Agent escalations & Human-in-the-Loop", "d": "" },
         { "t": "AI-assisted process discovery & documentation", "d": "UiPath Cartographer" },
         { "t": "One-time prompted automations", "d": "UiPath Delegate" },
         { "t": "LLM-as-a-judge guardrails & testing", "d": "" },
-        { "t": "Voice agents", "d": "" }
+        { "t": "Voice agents", "d": "Now in preview, on their way to GA" }
       ],
       "ai": [
-        { "t": "Computer-use agents for virtually any desktop/browser action", "d": "" },
-        { "t": "Long-horizon tasks", "d": "" },
+        { "t": "Mature computer-use agents for virtually any desktop/browser action", "d": "" },
+        { "t": "Long-horizon tasks", "d": "Just give the agent a goal, don’t worry about the steps — the agent plans and executes them. E.g. Claude Cowork, Gemini Tasks, ChatGPT Work" },
+        { "t": "Always-on agents, operating their own cloud computer", "d": "E.g. OpenClaw, Hermes Agent, GrokBot, OpenAI Dots, Meta Muse" },
         { "t": "Agent swarms", "d": "" },
         { "t": "Orchestrator agents & specialized subagents", "d": "" }
       ],
