@@ -63,7 +63,7 @@
     ]
   },
   "faqs": [
-    { "q": "Do I need programming skills to start?", "a": "Not strictly — especially for BA/PM tracks or low-code StudioX and agent builders. Basic familiarity with logic, OOP, .NET (C#/VB.NET), Python, HTML/JS and prompting gives you a massive edge." },
+    { "q": "Do I need programming skills to start?", "a": "Not strictly — especially for BA/PM tracks or low-code tools and agent builders. Basic familiarity with logic, OOP, .NET (C#/VB.NET), Python, HTML/JS and prompting gives you a massive edge." },
     { "q": "Are these tools free for students?", "a": "Yes: UiPath Community Edition, Automation Anywhere Community Edition, Power Automate Free/Developer plans, and all three local LLM runtimes are free for learning." },
     { "q": "What if I use macOS or Linux?", "a": "Classic enterprise desktop UI automation still leans heavily on Windows, but cloud IDEs (UiPath Studio Web, Automation Anywhere, Power Automate Cloud), browser-based agents and open-source tools like Robot Framework work natively on macOS and Linux." }
   ],
