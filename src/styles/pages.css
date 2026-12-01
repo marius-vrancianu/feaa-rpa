@@ -159,6 +159,8 @@
 .reading li { border-bottom: 1px solid var(--line-2); }
 .reading a { display: flex; justify-content: space-between; gap: 16px; align-items: center; min-height: 60px; color: var(--ink); text-decoration: none; font-weight: 700; }
 .reading a:hover { color: var(--ai-ink); }
+.reading-intro { margin: 12px 0 0; color: var(--ink-2); max-width: 52ch; text-wrap: pretty; }
+.reading__host { margin-left: 8px; font-family: var(--font-mono); font-size: 13px; font-weight: 400; color: var(--ink-2); }
 
 /* ---------- contact ---------- */
 .disclaimer { margin-top: 32px; max-width: 72ch; padding: 18px 22px; border-left: 3px solid var(--ai); background: var(--surface-2); border-radius: 0 6px 6px 0; }

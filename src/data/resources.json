@@ -67,11 +67,14 @@
     { "q": "Are these tools free for students?", "a": "Yes: UiPath Community Edition, Automation Anywhere Community Edition, Power Automate Free/Developer plans, and all three local LLM runtimes are free for learning." },
     { "q": "What if I use macOS or Linux?", "a": "Classic enterprise desktop UI automation still leans heavily on Windows, but cloud IDEs (UiPath Studio Web, Automation Anywhere, Power Automate Cloud), browser-based agents and open-source tools like Robot Framework work natively on macOS and Linux." }
   ],
-  "reading": [
-    { "t": "Automatify — Agentic AI explained", "url": "https://www.automatify.ch/en/trendthema-agentic-ai/" },
-    { "t": "UiPath ScreenPlay docs", "url": "https://docs.uipath.com/agents/automation-cloud/latest/user-guide-screenplay/overview" },
-    { "t": "Anthropic — Computer Use", "url": "https://www.anthropic.com/news/3-5-models-and-computer-use" },
-    { "t": "OpenAI — ChatGPT Agent Mode", "url": "https://chatgpt.com/features/agent/" },
-    { "t": "Google — Gemini Agent overview", "url": "https://gemini.google/overview/agent/" }
-  ]
+  "whichAi": {
+    "q": "How do I know which AI to use for my use case?",
+    "intro": "Compare models on independent benchmarks for your kind of task — quality, speed and price. The ones I use most:",
+    "links": [
+      { "t": "Artificial Analysis", "url": "https://artificialanalysis.ai/" },
+      { "t": "Arena", "url": "https://arena.ai/" },
+      { "t": "Vals AI", "url": "https://www.vals.ai/home" },
+      { "t": "Epoch AI", "url": "https://epoch.ai/" }
+    ]
+  }
 }

@@ -74,9 +74,17 @@ export function ResourcesPage() {
           </div>
         </div>
         <div>
-          <h2 className="h2-sm">Further reading</h2>
+          <h2 className="h2-sm">{R.whichAi.q}</h2>
+          <p className="reading-intro">{R.whichAi.intro}</p>
           <ul className="reading">
-            {R.reading.map(l => <li key={l.url}><a href={l.url} target="_blank" rel="noopener">{l.t} <span aria-hidden="true">↗</span></a></li>)}
+            {R.whichAi.links.map(l => (
+              <li key={l.url}>
+                <a href={l.url} target="_blank" rel="noopener">
+                  <span>{l.t} <span className="reading__host">{new URL(l.url).hostname.replace(/^www\./, '')}</span></span>
+                  <span aria-hidden="true">↗</span>
+                </a>
+              </li>
+            ))}
           </ul>
         </div>
       </div>
