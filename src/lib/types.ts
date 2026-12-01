@@ -24,6 +24,8 @@ export interface EraArt {
   width?: number;
   /** Greyscale file used as a luminance mask (white = full ink), for shaded artwork. */
   shaded?: boolean;
+  /** Fill the whole available space (its desktop column / half the phone row) at this width÷height ratio. */
+  fill?: number;
 }
 
 export interface Era {

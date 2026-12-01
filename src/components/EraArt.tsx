@@ -26,7 +26,7 @@ export function EraArt({ art, start }: { art: Art[]; start: number }) {
   }, []);
 
   return (
-    <div ref={ref} aria-hidden="true" className={'era-art' + (shown ? ' is-in' : '')}>
+    <div ref={ref} aria-hidden="true" className={'era-art' + (art.every(a => a.fill) ? ' fill' : '') + (shown ? ' is-in' : '')}>
       {art.map((a, k) => {
         const url = `url("${asset(a.src)}")`;
         return (
@@ -37,6 +37,7 @@ export function EraArt({ art, start }: { art: Art[]; start: number }) {
               WebkitMaskImage: url, maskImage: url, ['--k' as string]: k,
               ...(a.scale ? { ['--s' as string]: a.scale } : {}),
               ...(a.width ? { ['--w' as string]: a.width } : {}),
+              ...(a.fill ? { aspectRatio: String(a.fill) } : {}),
             }}
           />
         );

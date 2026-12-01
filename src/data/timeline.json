@@ -118,8 +118,8 @@
     {
       "years": "2025",
       "art": [
-        { "src": "images/eras/left-hand.svg", "width": 1.8, "shaded": true },
-        { "src": "images/eras/right-hand.svg", "width": 1.8, "shaded": true }
+        { "src": "images/eras/left-hand.svg", "shaded": true, "fill": 2.107 },
+        { "src": "images/eras/right-hand.svg", "shaded": true, "fill": 1.68 }
       ],
       "short": "'25 ✦",
       "title": "“The Year of the Agents”",

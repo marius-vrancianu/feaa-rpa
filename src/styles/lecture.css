@@ -137,6 +137,14 @@
 /* shaded artwork: greyscale file, brightness becomes ink density */
 .era-art__img.shaded { -webkit-mask-source-type: luminance; mask-mode: luminance; }
 @media (max-width: 899px) { .era-art__img { max-width: calc(50% - 14px); } }
+/* fill rows (the hands): each image takes all the space it has, pointing at the centre */
+.era-art.fill { gap: 0; padding-right: 0; }
+.era-art.fill .era-art__img { flex: 1 1 0; width: auto; height: auto; max-width: none; }
+.era-art.fill .era-art__img.left { -webkit-mask-position: right bottom; mask-position: right bottom; }
+.era-art.fill .era-art__img.right { -webkit-mask-position: left bottom; mask-position: left bottom; }
+@media (min-width: 900px) {
+  .era-art.fill .era-art__img { width: 100%; justify-self: stretch; }
+}
 @media (min-width: 900px) {
   .era-art {
     grid-column: 1 / -1; display: grid; grid-template-columns: minmax(0, 1fr) 200px minmax(0, 1fr);
