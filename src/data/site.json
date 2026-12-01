@@ -11,7 +11,7 @@
   },
   "company": {
     "name": "Automatify AG",
-    "profile": "Automation consulting & engineering company founded in 2021 across Switzerland and Romania, focused on the DACH market. UiPath & Automation Anywhere Platinum Partner; certified on MS Azure AI Foundry, MS Power Platform, Boomi, and Meta Llama.",
+    "profile": "Automation consulting & engineering company founded in 2021 across Switzerland and Romania, focused on the DACH market. It started with RPA and process automation and now builds full-stack web and desktop apps alongside all kinds of robotic and agentic automation and integrations — across five areas: Agentic Automation, Impact AI Studio, the Intelligent Data Platform, Enterprise Automation Platforms and Data Analytics. One goal: automate processes, boost efficiency, cut cost and stay competitive.",
     "links": [
       { "t": "Website", "url": "https://automatify.ch/en" },
       { "t": "Case studies & project demos", "url": "https://automatify.ch/en/cases" },
