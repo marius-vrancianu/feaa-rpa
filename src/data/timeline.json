@@ -95,8 +95,8 @@
     {
       "years": "2024",
       "art": [
-        { "src": "images/eras/left-hand.svg", "width": 1.8, "shaded": true },
-        { "src": "images/eras/right-hand.svg", "width": 1.8, "shaded": true }
+        { "src": "images/eras/ai-computer.svg" },
+        { "src": "images/eras/ai-brain.svg" }
       ],
       "short": "'24",
       "title": "Early Sparks of General-Purpose AI",
@@ -117,6 +117,10 @@
     },
     {
       "years": "2025",
+      "art": [
+        { "src": "images/eras/left-hand.svg", "width": 1.8, "shaded": true },
+        { "src": "images/eras/right-hand.svg", "width": 1.8, "shaded": true }
+      ],
       "short": "'25 ✦",
       "title": "“The Year of the Agents”",
       "context": "THE MERGE: deterministic automation and autonomous AI agents fuse into unified Agentic Process Automation (APA).",
