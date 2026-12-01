@@ -1,6 +1,7 @@
 import { AutomatifyLogo, FeaaLogo } from '../components/Logos';
 import { QrCode } from '../components/QrCode';
 import { asset, site } from '../lib/data';
+import { Rich } from '../lib/rich';
 
 export function ContactPage() {
   const { lecturer: L, company: C } = site;
@@ -38,6 +39,7 @@ export function ContactPage() {
           <div className="label">Academic context</div>
           <span style={{ justifySelf: 'start', display: 'flex' }}><FeaaLogo height={44} pad="8px 12px" /></span>
           <p>{site.academic.text}</p>
+          <p className="courtesy"><Rich text={site.academic.courtesy} /></p>
           <div className="qr-row">
             <div className="qr-box" style={{ width: 148, height: 148, padding: 10, border: '1px solid var(--line)', boxSizing: 'content-box' }}>
               <QrCode value={site.siteUrl} label={`QR code linking to ${site.siteLabel}`} />

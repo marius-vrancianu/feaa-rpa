@@ -163,6 +163,8 @@
 .reading__host { margin-left: 8px; font-family: var(--font-mono); font-size: 13px; font-weight: 400; color: var(--ink-2); }
 
 /* ---------- contact ---------- */
+.contact-card p.courtesy { margin-top: -6px; font-size: 15.5px; }
+.contact-card p.courtesy b { color: var(--ink); }
 .disclaimer { margin-top: 32px; max-width: 72ch; padding: 18px 22px; border-left: 3px solid var(--ai); background: var(--surface-2); border-radius: 0 6px 6px 0; }
 .disclaimer p { margin: 0; color: var(--ink-2); font-size: 15.5px; line-height: 1.55; text-wrap: pretty; }
 .disclaimer b { color: var(--ink); }
