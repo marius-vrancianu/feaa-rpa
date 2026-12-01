@@ -129,13 +129,11 @@
       "rpaSub": "Heritage",
       "aiSub": "Frontier",
       "rpa": [
-        { "t": "Self-healing automations", "d": "" },
         { "t": "UiPath Agent Builder / Studio Web Agents", "d": "" },
         { "t": "Conversational Agents", "d": "" },
         { "t": "Deterministic + agentic orchestration", "d": "UiPath Maestro / BPMN" },
-        { "t": "MCP servers", "d": "" },
-        { "t": "UiPath ScreenPlay", "d": "Promptable Studio actions" },
-        { "t": "UiPath IXP and DeepRAG", "d": "Intelligent Extraction & Processing" }
+        { "t": "UiPath ScreenPlay + Healing Agent", "d": "Promptable Studio actions and self-healing automations" },
+        { "t": "UiPath IXP, MCP Servers & DeepRAG", "d": "Intelligent Extraction & Processing" }
       ],
       "ai": [
         { "t": "Mature GenAI tool-use & function calling", "d": "" },
