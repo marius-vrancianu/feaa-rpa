@@ -20,6 +20,10 @@ export interface EraArt {
   src: string;
   /** Optional size multiplier, e.g. 0.8 for a visually heavy illustration. */
   scale?: number;
+  /** Optional width multiplier for wide illustrations, e.g. 1.8. */
+  width?: number;
+  /** Greyscale file used as a luminance mask (white = full ink), for shaded artwork. */
+  shaded?: boolean;
 }
 
 export interface Era {

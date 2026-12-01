@@ -94,6 +94,10 @@
     },
     {
       "years": "2024",
+      "art": [
+        { "src": "images/eras/left-hand.svg", "width": 1.8, "shaded": true },
+        { "src": "images/eras/right-hand.svg", "width": 1.8, "shaded": true }
+      ],
       "short": "'24",
       "title": "Early Sparks of General-Purpose AI",
       "context": "Reasoning models, standardized tool protocols, and enterprise RAG move from labs into production previews.",

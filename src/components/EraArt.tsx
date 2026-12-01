@@ -32,8 +32,12 @@ export function EraArt({ art, start }: { art: Art[]; start: number }) {
         return (
           <span
             key={a.src}
-            className={'era-art__img ' + ((start + k) % 2 === 0 ? 'left' : 'right')}
-            style={{ WebkitMaskImage: url, maskImage: url, ['--k' as string]: k, ...(a.scale ? { ['--s' as string]: a.scale } : {}) }}
+            className={'era-art__img ' + ((start + k) % 2 === 0 ? 'left' : 'right') + (a.shaded ? ' shaded' : '')}
+            style={{
+              WebkitMaskImage: url, maskImage: url, ['--k' as string]: k,
+              ...(a.scale ? { ['--s' as string]: a.scale } : {}),
+              ...(a.width ? { ['--w' as string]: a.width } : {}),
+            }}
           />
         );
       })}
