@@ -161,6 +161,10 @@
 .reading a:hover { color: var(--ai-ink); }
 
 /* ---------- contact ---------- */
+.disclaimer { margin-top: 32px; max-width: 72ch; padding: 18px 22px; border-left: 3px solid var(--ai); background: var(--surface-2); border-radius: 0 6px 6px 0; }
+.disclaimer p { margin: 0; color: var(--ink-2); font-size: 15.5px; line-height: 1.55; text-wrap: pretty; }
+.disclaimer b { color: var(--ink); }
+.disclaimer__sign { white-space: nowrap; font-style: italic; }
 .contact-grid { margin-top: 48px; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 340px), 1fr)); gap: 12px; align-items: stretch; }
 .contact-card { padding: 28px; display: grid; gap: 18px; align-content: start; }
 .contact-card__name { font-size: 26px; font-weight: 700; letter-spacing: -.025em; line-height: 1.15; }

@@ -273,7 +273,7 @@ export function LecturePage() {
       {/* ---------- 1C timeline ---------- */}
       <section aria-labelledby="tl-h" className="tl-sec">
         <div className="wrap">
-          <div className="eyebrow">03 · The timeline, 1983 → 2026</div>
+          <div className="eyebrow">03 · The timeline, 1983 → 2026+</div>
           <h2 id="tl-h" className="h2">Two threads, <span className="accent">converging.</span></h2>
           <p className="lede">For four decades, deterministic automation and artificial intelligence evolved on separate tracks. Scroll and watch them close the gap — until 2025, when they fuse.</p>
           <div className="legend">
@@ -307,7 +307,7 @@ export function LecturePage() {
         <div className="wrap swarm__in">
           <div className="swarm__top">
             <div>
-              <div className="eyebrow" style={{ color: '#e0703c' }}>2026 → · What comes next</div>
+              <div className="eyebrow" style={{ color: '#d45f2a' }}>2026 → · What comes next</div>
               <h2 id="swarm-h">Robots and agents, <span className="hot">working as one swarm.</span></h2>
             </div>
             <div aria-hidden="true" className="swarm__stat">{swarmStat}</div>

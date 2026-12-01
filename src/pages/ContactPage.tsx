@@ -46,6 +46,10 @@ export function ContactPage() {
           </div>
         </div>
       </div>
+
+      <aside aria-label="Disclaimer" className="disclaimer">
+        <p><b>Disclaimer:</b> {site.disclaimer} <span className="disclaimer__sign">— {site.disclaimerSign}</span></p>
+      </aside>
     </main>
   );
 }

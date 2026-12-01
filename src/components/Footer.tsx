@@ -17,6 +17,7 @@ export function Footer() {
         </a>
         <span>{site.academic.footer}</span>
         <span>{site.lecturer.name} · <a href={`mailto:${site.lecturer.email}`}>{site.lecturer.email}</a></span>
+        <span>Illustrations: <a href="https://www.svgrepo.com/" target="_blank" rel="noopener">SVG Repo</a></span>
         <button className="btn-ghost to-top" onClick={backToTop}>Back to top <span aria-hidden="true">↑</span></button>
       </div>
     </footer>

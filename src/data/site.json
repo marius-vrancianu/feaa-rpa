@@ -1,6 +1,8 @@
 {
   "siteUrl": "https://marius-vrancianu.github.io/feaa-rpa/",
   "siteLabel": "marius-vrancianu.github.io/feaa-rpa",
+  "disclaimer": "At today’s rate of progress, the news we hear at breakfast is already outdated by lunch. Given this fast pace, some of the products, platforms and capabilities mentioned in the lecture may have been rebranded, renamed or merged with others in the meantime. My bad if I unintentionally kept some outdated information — I’m doing my best to keep this up to date.",
+  "disclaimerSign": "M.V.",
   "lecturer": {
     "name": "Marius Vrâncianu",
     "role": "Lead RPA Developer & Solution Architect @ Automatify AG",
