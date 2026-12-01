@@ -45,6 +45,10 @@
     },
     {
       "years": "Mid-2010s – 2021",
+      "art": [
+        { "src": "images/eras/cloud-computing.svg" },
+        { "src": "images/eras/network.svg" }
+      ],
       "short": "'15–'21",
       "title": "Cloud SaaS, APIs & Pre-LLM",
       "context": "Cloud-first SaaS (Salesforce, Workday, ServiceNow) fragments workflows across dozens of web apps; REST APIs standardize; narrow enterprise AI begins.",
