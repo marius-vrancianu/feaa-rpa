@@ -79,11 +79,13 @@ export function RobotScene({ bubble, captcha }: { bubble: string; captcha: Captc
         <B l={21} t={63.9} w={6.2} h={3.1} s={{ boxSizing: 'border-box', background: 'var(--surface)', border: '2px solid var(--ink)', borderRadius: 6, transform: 'rotate(-20deg)', transformOrigin: 'left center' }} />
         <B l={30.2} t={59.2} w={1.7} h={3.1} s={{ boxSizing: 'border-box', border: '2.5px solid var(--ai)', borderLeft: 0, borderRadius: '0 6px 6px 0' }} />
         <B l={26.9} t={57.8} w={4.3} h={6.1} s={{ background: 'var(--ai)', borderRadius: '2px 2px 6px 6px' }} />
-        <B l={13.8} t={42.2} w={8.1} s={{ aspectRatio: '1', background: SKIN, borderRadius: '50%' }} />
-        <B l={13.8} t={41.1} w={8.1} h={3.3} s={{ background: 'var(--ink)', borderRadius: '17px 17px 3px 3px' }} />
-        <B l={18.4} t={45.4} w={2.8} s={{ aspectRatio: '1', boxSizing: 'border-box', border: '1.5px solid var(--ink)', borderRadius: '50%', display: 'grid', placeItems: 'center' }}>
-          <span style={{ width: '35%', aspectRatio: '1', background: 'var(--ink)', borderRadius: '50%' }} />
+        {/* head with a friendly face (two dot eyes + smile, turned slightly toward the robot) */}
+        <B l={13.8} t={42.2} w={8.1} s={{ aspectRatio: '1', background: SKIN, borderRadius: '50%' }}>
+          <span style={{ position: 'absolute', left: '36%', top: '50%', width: '11%', aspectRatio: '1', background: 'var(--ink)', borderRadius: '50%' }} />
+          <span style={{ position: 'absolute', left: '62%', top: '50%', width: '11%', aspectRatio: '1', background: 'var(--ink)', borderRadius: '50%' }} />
+          <span style={{ position: 'absolute', left: '40%', top: '62%', width: '30%', height: '16%', boxSizing: 'border-box', borderBottom: '2px solid var(--ink)', borderRadius: '0 0 50% 50% / 0 0 100% 100%' }} />
         </B>
+        <B l={13.8} t={41.1} w={8.1} h={3.3} s={{ background: 'var(--ink)', borderRadius: '17px 17px 3px 3px' }} />
       </div>
       <p className="bubble">{bubble}</p>
     </div>
