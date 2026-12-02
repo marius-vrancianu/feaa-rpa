@@ -221,10 +221,12 @@ export function LecturePage() {
               <div className="card proscons">
                 <div className="eyebrow" style={{ color: 'var(--rpa-ink)' }}>+ Pros</div>
                 <ul className="bullets">{concepts.is.pros.map(p => <li key={p}><span aria-hidden="true" className="dot" style={{ background: 'var(--rpa)' }} />{p}</li>)}</ul>
+                <EraArt art={concepts.is.prosArt} variant="card" />
               </div>
               <div className="card proscons">
                 <div className="eyebrow">− Cons</div>
                 <ul className="bullets">{concepts.is.cons.map(p => <li key={p}><span aria-hidden="true" className="dot" style={{ background: 'var(--ai)' }} />{p}</li>)}</ul>
+                <EraArt art={concepts.is.consArt} variant="card" delay={1} />
               </div>
             </div>
           ) : (

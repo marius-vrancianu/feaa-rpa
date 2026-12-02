@@ -10,7 +10,8 @@ import type { EraArt as Art } from '../lib/types';
  * all eras); on phones they sit to the right of the rails.
  * The reveal animation is defined once in lecture.css (`--art-reveal-*`).
  */
-export function EraArt({ art, start }: { art: Art[]; start: number }) {
+/** `delay` shifts this row in the shared stagger, e.g. 1 = start one --art-reveal-stagger later. */
+export function EraArt({ art, start = 0, variant, delay = 0 }: { art: Art[]; start?: number; variant?: 'card'; delay?: number }) {
   const ref = useRef<HTMLDivElement>(null);
   const [shown, setShown] = useState(false);
 
@@ -19,7 +20,8 @@ export function EraArt({ art, start }: { art: Art[]; start: number }) {
   // The row must also be on screen, so on tall phone eras the fade is not spent out of view.
   useEffect(() => {
     const el = ref.current;
-    const era = el?.closest('.era');
+    // The section the art belongs to: its era, or (for card art) the lecture section around it.
+    const era = el?.closest('.era, .sec');
     if (!el || !era) return;
     let raf = 0;
     const check = () => {
@@ -41,7 +43,7 @@ export function EraArt({ art, start }: { art: Art[]; start: number }) {
   }, []);
 
   return (
-    <div ref={ref} aria-hidden="true" className={'era-art' + (art.every(a => a.fill) ? ' fill' : '') + (shown ? ' is-in' : '')}>
+    <div ref={ref} aria-hidden="true" className={'era-art' + (variant ? ' card-art' : art.every(a => a.fill) ? ' fill' : '') + (shown ? ' is-in' : '')}>
       {art.map((a, k) => {
         const url = `url("${asset(a.src)}")`;
         return (
@@ -49,7 +51,7 @@ export function EraArt({ art, start }: { art: Art[]; start: number }) {
             key={a.src}
             className={'era-art__img ' + ((start + k) % 2 === 0 ? 'left' : 'right') + (a.shaded ? ' shaded' : '')}
             style={{
-              WebkitMaskImage: url, maskImage: url, ['--k' as string]: k,
+              WebkitMaskImage: url, maskImage: url, ['--k' as string]: k + delay,
               ...(a.scale ? { ['--s' as string]: a.scale } : {}),
               ...(a.width ? { ['--w' as string]: a.width } : {}),
               ...(a.fill ? { aspectRatio: String(a.fill) } : {}),

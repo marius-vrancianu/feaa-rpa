@@ -4,6 +4,8 @@
     "paradigm": "Old technology, new paradigm.",
     "paradigmText": "Accessing systems and databases through the **front-end GUI, like a human** — rather than through classic back-end APIs or databases.",
     "pros": ["Low-code", "Fast to ship", "Cheap relative to legacy rewrites", "Runs on top of existing infrastructure"],
+    "prosArt": [{ "src": "images/eras/vintage-car.svg", "fill": 3.225 }],
+    "consArt": [{ "src": "images/eras/steam-train.svg", "fill": 3.488 }],
     "cons": ["Brittle when target UIs change unexpectedly", "Costly to maintain in complex, shifting IT landscapes"]
   },
   "isnt": {
