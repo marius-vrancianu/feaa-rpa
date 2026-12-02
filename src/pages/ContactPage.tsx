@@ -38,7 +38,7 @@ export function ContactPage() {
         <div className="card contact-card">
           <div className="label">Academic context</div>
           <span style={{ justifySelf: 'start', display: 'flex' }}><FeaaLogo height={44} pad="8px 12px" /></span>
-          <p>{site.academic.text}</p>
+          <p><Rich text={site.academic.text} /></p>
           <p className="courtesy"><Rich text={site.academic.courtesy} /></p>
           <div className="qr-row">
             <div className="qr-box" style={{ width: 148, height: 148, padding: 10, border: '1px solid var(--line)', boxSizing: 'content-box' }}>

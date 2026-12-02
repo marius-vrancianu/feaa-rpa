@@ -1,6 +1,6 @@
 # How “Robotic” is Robotic Process Automation?
 
-Interactive guest lecture for the Master’s programmes *Artificial Intelligence for Business* and *Digital Human Resources Management* at **FEAA, Alexandru Ioan Cuza University of Iași**, by Marius Vrâncianu (Automatify AG).
+Interactive guest lecture for the Master’s courses *Artificial Intelligence for Business* (Software Development & Business Information Systems) and *Digital Human Resources Management* (Strategic Human Resource Management in Europe) at **FEAA, Alexandru Ioan Cuza University of Iași**, by Marius Vrâncianu (Automatify AG).
 
 **Live:** https://marius-vrancianu.github.io/feaa-rpa/
 
