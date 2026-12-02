@@ -1,6 +1,11 @@
 /* ---------- team ---------- */
 .team-tools { margin-top: 32px; display: flex; flex-wrap: wrap; align-items: center; gap: 12px 20px; }
 .team-tools .seg button { min-height: 46px; padding: 0 20px; letter-spacing: 0; }
+/* Phones: the two lens buttons don't fit side by side, so stack them as equal, centred halves of one rounded control. */
+@media (max-width: 520px) {
+  .team-tools .seg { display: grid; grid-template-columns: 1fr; width: 100%; border-radius: 28px; }
+  .team-tools .seg button { justify-content: center; text-align: center; }
+}
 .team-cols { margin-top: 48px; display: flex; flex-wrap: wrap; gap: 40px 56px; align-items: flex-start; }
 .team-roles { flex: 1 1 340px; min-width: 0; }
 /* Stick the roles beside the pipeline only when the two columns sit side by side
